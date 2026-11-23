@@ -1,23 +1,35 @@
 ---
-title: "New Hope Bird Alliance - Habitat Trend Lines"
-subtitle: "Observed bird counts by location and season, 1980 onward"
-format: pdf
+title: "New Hope Bird Alliance — Habitat Trends"
+subtitle: "Observed bird counts by location, season, and habitat (1980 onward)"
+authors: "Matthew Del Preto, Tate Commission, Sabrina Chen, Joel Ihm, Alex Chu"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-fold: true
+  pdf:
+    toc: true
+    number-sections: true
+    geometry: margin=0.7in
+    fontsize: 10pt
 execute:
-  echo: true
+  echo: false
   warning: false
   message: false
 ---
-
-This document uses **only Joel's six habitat CSV files** in `habitat_data/`. Each graph shows observed annual counts (points) and a smooth descriptive trend for each habitat (lines). The curves are not adjusted for survey effort and are not estimates of true population size.
-
-Save this `.qmd` file in the **main repository folder**, next to `new-hope-birds.Rproj`. You can run chunks individually using the green arrows, or click **Render** to generate the full report.
-
-## 1. Load packages and set colors
-
+# Background and Methods in Brief
+The New Hope Birds Project aims to study bird populations within the North Carolina Research Triangle. Our objective is to analyze trends in bird populations over several decades in various locations within the Research Triangle. In this, we can identify patterns pertaining to North Carolina birds based on their species and habitat types. Additionally, we aim to create an interactive trend visualization tool that can be deployed and accessed on the New Hope website. In this study, we looked at Durham, Chapel Hill, and Jordan Lake as locations of interest.
+To format and analyze the data, we used R as our primary language. First, we had to aggregate the Durham spring and winter excel sheets into two csv’s for each season to match the Jordan Lake and Chapel Hill data formatting. We did this by excluding any columns that didn’t give us any counts of bird populations. We then standardized each yearly data set and checked for duplicate species among the datasets. We then used a full join to combine all the datasets by species name, leaving us with only the counts for each species. To develop the habitat data spreadsheets, we grouped the species by habitats (Forest, grassland, aridland, wetland and coast, tundra, and habitat generalist). We mapped each bird species to habitats based on a species guide using a JSON file. From there, we calculated the population counts for each habitat type in an R file that pulled from the JSON formatting file.
+Two complementary displays are used. First, annual observed counts are plotted alongside LOESS smooths (span 0.75), with approximate pointwise 95% confidence bands produced by `geom_smooth()`. Second, percentage-change summaries compare fitted values at the first and last available years. For these summaries, LOESS is fitted to `log(count + 1)`, which avoids negative fitted counts on the transformed scale. The reported percentage change is `100 * (exp(fitted_end - fitted_start) - 1)`; it therefore compares fitted **count + 1** values, not untransformed observed counts.
+Approximate 95% percentile confidence intervals for the percentage-change estimates use **500 residual bootstrap resamples**: years stay fixed, residuals on the log-transformed scale are sampled with replacement, and LOESS is refitted. These intervals depend on the bootstrap assumptions and do not account for survey effort or potential serial correlation. The LOESS confidence bands and the percentage-change bootstrap intervals are different uncertainty summaries.
+A trendline app was also created through HTML. This app displays 6 trendlines (Durham, Chapel Hill, and Jordan Lake in spring and winter) for any species selected through the app. This app was used for the species analysis later in this report.
 ```{r}
+#| label: setup
 library(tidyverse)
-
+library(grid)
 start_year <- 1980
+n_boot <- 500
+set.seed(240)
 habitat_colors <- c(
   "Forest birds" = "#009E73",
   "Grassland birds" = "#E69F00",
@@ -26,104 +38,44 @@ habitat_colors <- c(
   "Tundra birds" = "#CC79A7",
   "Habitat generalists" = "#555555"
 )
-
+# Works whether the QMD is in the project root or a subfolder.
+data_dir <- if (dir.exists("habitat_data")) "habitat_data" else "../habitat_data"
+if (!dir.exists(data_dir)) stop("Cannot find habitat_data. Place this QMD in the project folder or a direct subfolder.")
 dir.create("habitat-trend-plots", showWarnings = FALSE)
-```
-
-## 2. Read Joel's data
-
-Joel's CSVs have one row per habitat and one column per year. We turn those year columns into two variables, `year` and `count`, so ggplot can use them.
-
-```{r}
 read_habitat <- function(location, season) {
-  file <- paste0("../habitat_data/", location, "_", season, "_habitat.csv")
-
+  file <- file.path(data_dir, paste0(location, "_", season, "_habitat.csv"))
+  if (!file.exists(file)) stop("Missing data file: ", file)
   read.csv(file, check.names = FALSE) |>
     pivot_longer(cols = -habitat, names_to = "year", values_to = "count") |>
     mutate(
-      year = as.integer(year),
-      count = as.numeric(count),
+      year = suppressWarnings(as.integer(year)),
+      count = suppressWarnings(as.numeric(count)),
       habitat = factor(habitat, levels = names(habitat_colors))
     ) |>
-    filter(year >= start_year) |>
+    filter(!is.na(year), year >= start_year) |>
     arrange(habitat, year)
 }
+locations <- tibble(
+  location = c("durham", "durham", "chapel_hill", "chapel_hill", "jordan_lake", "jordan_lake"),
+  season = c("spring", "winter", "spring", "winter", "spring", "winter"),
+  title = c("Durham — Spring", "Durham — Winter", "Chapel Hill — Spring", "Chapel Hill — Winter", "Jordan Lake — Spring", "Jordan Lake — Winter")
+)
 ```
-
-## 3. Make a simple trend-line graph
-
-The dots show the observed counts. The smooth curves are LOESS trend lines, with no confidence interval shading. We use the same colors for all six graphs.
-
+# Habitat trends and estimated percentage changes
+Each row pairs observed annual counts and their LOESS trend (left) with the fitted percentage change and its approximate 95% residual-bootstrap confidence interval (right) for the same location and season. Dots represent observed annual counts; shaded areas are approximate pointwise 95% confidence bands around the raw-count LOESS trends. The bands and bootstrap intervals describe different types of uncertainty. Negative fitted raw counts are smoothing artifacts, not negative bird counts. A percentage-change interval crossing zero includes both positive and negative fitted changes under the model and bootstrap procedure. Counts are not adjusted for survey effort.
 ```{r}
+#| label: trend-function
 plot_habitat <- function(location, season, title) {
   birds <- read_habitat(location, season)
-
-  p <- ggplot(birds, aes(x = year, y = count, color = habitat)) +
+  p <- ggplot(birds, aes(year, count, color = habitat, fill = habitat)) +
     geom_point(alpha = 0.3, size = 0.8, na.rm = TRUE) +
     geom_smooth(method = "loess", formula = y ~ x,
-                span = 0.75, se = FALSE, linewidth = 1, na.rm = TRUE) +
+                span = 0.75, se = TRUE, level = 0.95,
+                linewidth = 1, alpha = 0.10, na.rm = TRUE) +
     scale_color_manual(values = habitat_colors, drop = FALSE) +
+    scale_fill_manual(values = habitat_colors, drop = FALSE) +
+    guides(fill = "none", color = guide_legend(nrow = 2)) +
     scale_x_continuous(breaks = seq(1980, max(birds$year), by = 10)) +
     scale_y_continuous(labels = scales::comma) +
-    labs(
-      title = title,
-      subtitle = paste("Habitat trends from 1980 to", max(birds$year)),
-      x = "Year", y = "Observed bird count", color = "Habitat",
-      caption = "Dots: annual counts | Lines: LOESS trends | Not adjusted for survey effort"
-    ) +
-    theme_minimal() +
-    theme(legend.position = "bottom")
-
-  ggsave(
-    filename = paste0("habitat-trend-plots/", location, "_", season,
-                      "_habitat_trendlines.png"),
-    plot = p, width = 11, height = 7, dpi = 300
-  )
-
-  p  # Display the plot when the chunk runs
-}
-```
-
-## 4. Durham — Spring
-
-```{r}
-plot_habitat("durham", "spring", "Durham — Spring")
-```
-
-## 5. Durham — Winter
-
-```{r}
-plot_habitat("durham", "winter", "Durham — Winter")
-```
-
-## 6. Chapel Hill — Spring
-
-```{r}
-plot_habitat("chapel_hill", "spring", "Chapel Hill — Spring")
-```
-
-## 7. Chapel Hill — Winter
-
-```{r}
-plot_habitat("chapel_hill", "winter", "Chapel Hill — Winter")
-```
-
-## 8. Jordan Lake — Spring
-
-```{r}
-plot_habitat("jordan_lake", "spring", "Jordan Lake — Spring")
-```
-
-## 9. Jordan Lake — Winter
-
-```{r}
-plot_habitat("jordan_lake", "winter", "Jordan Lake — Winter")
-```
-
-## Notes and limitations
-
-- These are **observed bird counts**, not survey-effort-adjusted population estimates.
-- Some habitats have zero counts throughout, so their curves may overlap at zero.
-- Jordan Lake spring has an all-zero year in 2020 in the supplied data; this should be checked with the team before interpreting it as a genuine decline.
-- LOESS can produce fitted values below zero near very small counts. Such values are a smoothing artifact, not negative bird counts.
-- Each location and season remains separate, as requested. No outside datasets are used.
+    labs(title = title,
+         subtitle = paste("Habitat trends from 1980 to", max(birds$year)),

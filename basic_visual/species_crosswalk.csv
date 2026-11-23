@@ -1,0 +1,397 @@
+species,n_rows,key,n_hyphens,canonical
+Acadian Flycatcher,163,acadian flycatcher,0,Acadian Flycatcher
+Accipiter sp,46,accipiter sp,0,Accipiter sp
+Alder Flycatcher,46,alder flycatcher,0,Alder Flycatcher
+American Bittern,356,american bittern,0,American Bittern
+American Black Duck,356,american black duck,0,American Black Duck
+American Coot,356,american coot,0,American Coot
+American Crow,356,american crow,0,American Crow
+American Goldfinch,356,american goldfinch,0,American Goldfinch
+American Kestrel,356,american kestrel,0,American Kestrel
+American Pipit,356,american pipit,0,American Pipit
+American Redstart,208,american redstart,0,American Redstart
+American Robin,356,american robin,0,American Robin
+American Tree Sparrow,138,american tree sparrow,0,American Tree Sparrow
+American White Pelican,49,american white pelican,0,American White Pelican
+American Widgeon,49,american widgeon,0,American Widgeon
+American Wigeon,261,american wigeon,0,American Wigeon
+American Woodcock,356,american woodcock,0,American Woodcock
+Anhinga,218,anhinga,0,Anhinga
+Bachman's Sparrow,207,bachmans sparrow,0,Bachman's Sparrow
+Bald Eagle,356,bald eagle,0,Bald Eagle
+Baltimore Oriole,356,baltimore oriole,0,Baltimore Oriole
+Bank Swallow,163,bank swallow,0,Bank Swallow
+Barn Owl,208,barn owl,0,Barn Owl
+BARN OWL,93,barn owl,0,Barn Owl
+Barn Swallow,163,barn swallow,0,Barn Swallow
+Barred Owl,356,barred owl,0,Barred Owl
+Bay-breasted Warbler,114,bay breasted warbler,1,Bay-breasted Warbler
+Belted Kingfisher,356,belted kingfisher,0,Belted Kingfisher
+Bewick's Wren,114,bewicks wren,0,Bewick's Wren
+Bk-throat Blue Warbler,55,bk throat blue warbler,1,Bk-throat Blue Warbler
+Black-and-white Warbler,356,black and white warbler,2,Black-and-white Warbler
+Black-and-White Warbler,49,black and white warbler,2,Black-and-white Warbler
+Black-bellied Plover,46,black bellied plover,1,Black-bellied Plover
+Black-billed Cuckoo,163,black billed cuckoo,1,Black-billed Cuckoo
+Black-cn. Night Heron,49,black cn night heron,1,Black-cn. Night Heron
+Black-crowned Night-Heron,207,black crowned night heron,2,Black-crowned Night-Heron
+Black-crowned Night Heron,49,black crowned night heron,1,Black-crowned Night-Heron
+Black Scoter,46,black scoter,0,Black Scoter
+Black Tern,46,black tern,0,Black Tern
+Black-th. Blue Warbler,49,black th blue warbler,1,Black-th. Blue Warbler
+Black-th. Green Warbler,49,black th green warbler,1,Black-th. Green Warbler
+Black-thr Blue Warbler,46,black thr blue warbler,1,Black-thr Blue Warbler
+Black-thr Green Warbler,46,black thr green warbler,1,Black-thr Green Warbler
+Black-throated Blue Warbler,117,black throated blue warbler,1,Black-throated Blue Warbler
+BLACK-THROATED BLUE WARBLER,93,black throated blue warbler,1,Black-throated Blue Warbler
+Black-throated Green Warbler,117,black throated green warbler,1,Black-throated Green Warbler
+Black Vulture,356,black vulture,0,Black Vulture
+Blackbird sp,46,blackbird sp,0,Blackbird sp
+Blackburnian Warbler,163,blackburnian warbler,0,Blackburnian Warbler
+Blackpoll Warbler,163,blackpoll warbler,0,Blackpoll Warbler
+Blue-gray Gnatcatcher,356,blue gray gnatcatcher,1,Blue-gray Gnatcatcher
+Blue Grosbeak,218,blue grosbeak,0,Blue Grosbeak
+BLUE GROSBEAK,93,blue grosbeak,0,Blue Grosbeak
+Blue-headed Vireo,356,blue headed vireo,1,Blue-headed Vireo
+Blue Jay,356,blue jay,0,Blue Jay
+Blue-winged Teal,356,blue winged teal,1,Blue-winged Teal
+Blue-winged Warbler,163,blue winged warbler,1,Blue-winged Warbler
+Bobolink,163,bobolink,0,Bobolink
+Bonaparte's Gull,356,bonapartes gull,0,Bonaparte's Gull
+Brewer's Blackbird,216,brewers blackbird,0,Brewer's Blackbird
+"""Brewster's"" Warbler",49,brewsters warbler,0,"""Brewster's"" Warbler"
+Broad-winged Hawk,256,broad winged hawk,1,Broad-winged Hawk
+Brown Creeper,356,brown creeper,0,Brown Creeper
+Brown-headed Cowbird,356,brown headed cowbird,1,Brown-headed Cowbird
+Brown-headed Nuthatch,356,brown headed nuthatch,1,Brown-headed Nuthatch
+Brown Thrasher,356,brown thrasher,0,Brown Thrasher
+Bufflehead,288,bufflehead,0,Bufflehead
+Buteo sp,46,buteo sp,0,Buteo sp
+Canada Goose,356,canada goose,0,Canada Goose
+Canada Warbler,163,canada warbler,0,Canada Warbler
+Canvasback,193,canvasback,0,Canvasback
+Cape May Warbler,163,cape may warbler,0,Cape May Warbler
+CAPE MAY WARBLER,93,cape may warbler,0,Cape May Warbler
+Cape MayWarbler,49,cape maywarbler,0,Cape MayWarbler
+Carolina Chickadee,356,carolina chickadee,0,Carolina Chickadee
+Carolina Wren,356,carolina wren,0,Carolina Wren
+Caspian Tern,163,caspian tern,0,Caspian Tern
+Cattle Egret,218,cattle egret,0,Cattle Egret
+Cedar Waxwing,356,cedar waxwing,0,Cedar Waxwing
+Cerulean Warbler,163,cerulean warbler,0,Cerulean Warbler
+Chestnut-sided Warbler,163,chestnut sided warbler,1,Chestnut-sided Warbler
+CHESTNUT-SIDED WARBLER,93,chestnut sided warbler,1,Chestnut-sided Warbler
+Chimney Swift,163,chimney swift,0,Chimney Swift
+Chipping Sparrow,356,chipping sparrow,0,Chipping Sparrow
+Chuck-will's-widow,114,chuck wills widow,2,Chuck-will's-widow
+Chuck-Will's-Widow,49,chuck wills widow,2,Chuck-will's-widow
+Chuck-wills-widow,49,chuck wills widow,2,Chuck-will's-widow
+Clay-colored Sparrow,45,clay colored sparrow,1,Clay-colored Sparrow
+Cliff Swallow,163,cliff swallow,0,Cliff Swallow
+Common Gallinule,114,common gallinule,0,Common Gallinule
+COMMON GALLINULE,93,common gallinule,0,Common Gallinule
+Common Goldeneye,193,common goldeneye,0,Common Goldeneye
+Common Grackle,356,common grackle,0,Common Grackle
+Common Loon,356,common loon,0,Common Loon
+Common Merganser,356,common merganser,0,Common Merganser
+Common Moorhen,49,common moorhen,0,Common Moorhen
+Common Nighthawk,163,common nighthawk,0,Common Nighthawk
+Common Raven,263,common raven,0,Common Raven
+COMMON RAVEN,93,common raven,0,Common Raven
+Common Redpoll,93,common redpoll,0,Common Redpoll
+Common Tern,163,common tern,0,Common Tern
+Common Yellowthroat,356,common yellowthroat,0,Common Yellowthroat
+Connecticut Warbler,49,connecticut warbler,0,Connecticut Warbler
+Cooper's Hawk,356,coopers hawk,0,Cooper's Hawk
+Crow sp,46,crow sp,0,Crow sp
+Dark-eyed Junco,195,dark eyed junco,1,Dark-eyed Junco
+"Dark-eyed ""Slate-colored"" Junco",161,dark eyed slate colored junco,2,"Dark-eyed ""Slate-colored"" Junco"
+Date,55,date,0,Date
+DICKCISSEL,161,dickcissel,0,DICKCISSEL
+Double-crested Cormorant,356,double crested cormorant,1,Double-crested Cormorant
+Dowitcher sp,46,dowitcher sp,0,Dowitcher sp
+Downy Woodpecker,356,downy woodpecker,0,Downy Woodpecker
+Duck sp,46,duck sp,0,Duck sp
+Dunlin,146,dunlin,0,Dunlin
+DUNLIN,93,dunlin,0,Dunlin
+Eared Grebe,45,eared grebe,0,Eared Grebe
+Eastern Bluebird,356,eastern bluebird,0,Eastern Bluebird
+Eastern Kingbird,208,eastern kingbird,0,Eastern Kingbird
+Eastern Meadowlark,356,eastern meadowlark,0,Eastern Meadowlark
+Eastern Pheobe,49,eastern pheobe,0,Eastern Pheobe
+Eastern Phoebe,356,eastern phoebe,0,Eastern Phoebe
+Eastern Screech-Owl,356,eastern screech owl,1,Eastern Screech-Owl
+Eastern Screech Owl,49,eastern screech owl,0,Eastern Screech-Owl
+Eastern Towhee,356,eastern towhee,0,Eastern Towhee
+Eastern Whip-poor-will,114,eastern whip poor will,2,Eastern Whip-poor-will
+Eastern Wood-Pewee,163,eastern wood pewee,1,Eastern Wood-Pewee
+Empidonax sp,46,empidonax sp,0,Empidonax sp
+European Starling,356,european starling,0,European Starling
+Evening Grosbeak,356,evening grosbeak,0,Evening Grosbeak
+Falcon sp,46,falcon sp,0,Falcon sp
+Field Sparrow,356,field sparrow,0,Field Sparrow
+Fish Crow,263,fish crow,0,Fish Crow
+FISH CROW,93,fish crow,0,Fish Crow
+Flycatcher sp,46,flycatcher sp,0,Flycatcher sp
+Forster's Tern,208,forsters tern,0,Forster's Tern
+Fox Sparrow,261,fox sparrow,0,Fox Sparrow
+G. Black-back Gull,55,g black back gull,1,G. Black-back Gull
+Gadwall,242,gadwall,0,Gadwall
+Glaucous Gull,46,glaucous gull,0,Glaucous Gull
+GLOSSY IBIS,68,glossy ibis,0,GLOSSY IBIS
+Glossy Ibis,49,glossy ibis,0,GLOSSY IBIS
+Golden-crowned Kinglet,356,golden crowned kinglet,1,Golden-crowned Kinglet
+Golden-winged Warbler,163,golden winged warbler,1,Golden-winged Warbler
+Grasshopper Sparrow,163,grasshopper sparrow,0,Grasshopper Sparrow
+Gray Catbird,356,gray catbird,0,Gray Catbird
+Gray-cheeked Thrush,163,gray cheeked thrush,1,Gray-cheeked Thrush
+Gray Flycatcher,45,gray flycatcher,0,Gray Flycatcher
+Great Black-backed Gull,45,great black backed gull,1,Great Black-backed Gull
+Great Blue Heron,356,great blue heron,0,Great Blue Heron
+Great Crested Flycatcher,163,great crested flycatcher,0,Great Crested Flycatcher
+Great Egret,356,great egret,0,Great Egret
+Great Horned Owl,356,great horned owl,0,Great Horned Owl
+Greater Scaup,242,greater scaup,0,Greater Scaup
+Greater White-fronted Goose,55,greater white fronted goose,1,Greater White-fronted Goose
+Greater Yellowlegs,263,greater yellowlegs,0,Greater Yellowlegs
+GREATER YELLOWLEGS,93,greater yellowlegs,0,Greater Yellowlegs
+Green Heron,356,green heron,0,Green Heron
+Green-winged Teal,242,green winged teal,1,Green-winged Teal
+Gull sp,46,gull sp,0,Gull sp
+Hairy Woodpecker,356,hairy woodpecker,0,Hairy Woodpecker
+Harris's Sparrow,49,harriss sparrow,0,Harris's Sparrow
+Hawk sp,46,hawk sp,0,Hawk sp
+Henslow's Sparrow,161,henslows sparrow,0,Henslow's Sparrow
+Hermit Thrush,356,hermit thrush,0,Hermit Thrush
+Herring Gull,356,herring gull,0,Herring Gull
+Hooded Merganser,356,hooded merganser,0,Hooded Merganser
+Hooded Warbler,163,hooded warbler,0,Hooded Warbler
+Horned Grebe,356,horned grebe,0,Horned Grebe
+Horned Lark,311,horned lark,0,Horned Lark
+Hours,55,hours,0,Hours
+House Finch,356,house finch,0,House Finch
+House Sparrow,356,house sparrow,0,House Sparrow
+House Wren,356,house wren,0,House Wren
+Hummingbird sp,46,hummingbird sp,0,Hummingbird sp
+Ibis sp,46,ibis sp,0,Ibis sp
+Iceland Gull,45,iceland gull,0,Iceland Gull
+Indigo Bunting,218,indigo bunting,0,Indigo Bunting
+Kentucky Warbler,163,kentucky warbler,0,Kentucky Warbler
+Killdeer,356,killdeer,0,Killdeer
+King Rail,163,king rail,0,King Rail
+KING RAIL,93,king rail,0,King Rail
+Kinglet sp,46,kinglet sp,0,Kinglet sp
+L. black-back Gull,55,l black back gull,1,L. black-back Gull
+LAPLAND LONGSPUR,93,lapland longspur,0,LAPLAND LONGSPUR
+Laughing Gull,208,laughing gull,0,Laughing Gull
+Least Bittern,49,least bittern,0,Least Bittern
+Least Flycatcher,163,least flycatcher,0,Least Flycatcher
+Least Sandpiper,311,least sandpiper,0,Least Sandpiper
+Lesser Black-backed Gull,45,lesser black backed gull,1,Lesser Black-backed Gull
+Lesser Scaup,356,lesser scaup,0,Lesser Scaup
+Lesser Yellowlegs,263,lesser yellowlegs,0,Lesser Yellowlegs
+LESSER YELLOWLEGS,93,lesser yellowlegs,0,Lesser Yellowlegs
+LINCOLN'S SPARROW,93,lincolns sparrow,0,LINCOLN'S SPARROW
+Lincoln's Sparrow,49,lincolns sparrow,0,LINCOLN'S SPARROW
+Little Blue Heron,256,little blue heron,0,Little Blue Heron
+Loggerhead Shrike,356,loggerhead shrike,0,Loggerhead Shrike
+Long-tailed Duck,100,long tailed duck,1,Long-tailed Duck
+Louisiana Waterthrush,163,louisiana waterthrush,0,Louisiana Waterthrush
+LOUISIANA WATERTHRUSH,93,louisiana waterthrush,0,Louisiana Waterthrush
+Magnolia Warbler,163,magnolia warbler,0,Magnolia Warbler
+Mallard,356,mallard,0,Mallard
+Marsh Wren,263,marsh wren,0,Marsh Wren
+Merlin,356,merlin,0,Merlin
+Miles,55,miles,0,Miles
+Mississippi Kite,163,mississippi kite,0,Mississippi Kite
+Mourning Dove,356,mourning dove,0,Mourning Dove
+Mute Swan,265,mute swan,0,Mute Swan
+N. Rough-winged Swallow,163,n rough winged swallow,1,N. Rough-winged Swallow
+N ROUGH-WINGED SWALLOW,93,n rough winged swallow,1,N. Rough-winged Swallow
+N. SAW-WHET OWL,93,n saw whet owl,1,N. SAW-WHET OWL
+Nashville Warbler,218,nashville warbler,0,Nashville Warbler
+Night-Heron sp,46,night heron sp,1,Night-Heron sp
+Northern Bobwhite,356,northern bobwhite,0,Northern Bobwhite
+Northern Cardinal,356,northern cardinal,0,Northern Cardinal
+Northern Flicker,195,northern flicker,0,Northern Flicker
+Northern Harrier,356,northern harrier,0,Northern Harrier
+Northern Mockingbird,356,northern mockingbird,0,Northern Mockingbird
+Northern Parula,163,northern parula,0,Northern Parula
+NORTHERN PARULA,93,northern parula,0,Northern Parula
+Northern Pintail,307,northern pintail,0,Northern Pintail
+Northern Shoveler,356,northern shoveler,0,Northern Shoveler
+Northern Waterthrush,163,northern waterthrush,0,Northern Waterthrush
+"Northern ""Yellow-shafted"" Flicker",161,northern yellow shafted flicker,1,"Northern ""Yellow-shafted"" Flicker"
+NUMBER OF BIRDS,55,number of birds,0,NUMBER OF BIRDS
+NUMBER OF SPECIES,55,number of species,0,NUMBER OF SPECIES
+Observers,55,observers,0,Observers
+Olive-sided Flycatcher,114,olive sided flycatcher,1,Olive-sided Flycatcher
+Orange-crowned Warbler,356,orange crowned warbler,1,Orange-crowned Warbler
+Orchard Oriole,163,orchard oriole,0,Orchard Oriole
+Osprey,356,osprey,0,Osprey
+Ovenbird,163,ovenbird,0,Ovenbird
+Owl sp,46,owl sp,0,Owl sp
+Painted Bunting,55,painted bunting,0,Painted Bunting
+Palm Warbler,356,palm warbler,0,Palm Warbler
+Parties,55,parties,0,Parties
+Party Species,49,party species,0,Party Species
+Pectoral Sandpiper,163,pectoral sandpiper,0,Pectoral Sandpiper
+PECTORAL SANDPIPER,93,pectoral sandpiper,0,Pectoral Sandpiper
+Peregrine Falcon,169,peregrine falcon,0,Peregrine Falcon
+PEREGRINE FALCON,93,peregrine falcon,0,Peregrine Falcon
+Philadelphia Vireo,114,philadelphia vireo,0,Philadelphia Vireo
+Pied-billed Grebe,356,pied billed grebe,1,Pied-billed Grebe
+Pileated Woodpecker,356,pileated woodpecker,0,Pileated Woodpecker
+Pine Siskin,356,pine siskin,0,Pine Siskin
+Pine Warbler,356,pine warbler,0,Pine Warbler
+Prairie Warbler,163,prairie warbler,0,Prairie Warbler
+Prothonotary Warbler,163,prothonotary warbler,0,Prothonotary Warbler
+Purple Finch,356,purple finch,0,Purple Finch
+Purple Martin,163,purple martin,0,Purple Martin
+PurpleFinch,49,purplefinch,0,PurpleFinch
+Rail sp,46,rail sp,0,Rail sp
+RARER SPECIES,49,rarer species,0,RARER SPECIES
+Red-bellied Woodpecker,356,red bellied woodpecker,1,Red-bellied Woodpecker
+Red-breasted Merganser,356,red breasted merganser,1,Red-breasted Merganser
+Red-breasted Nuthatch,356,red breasted nuthatch,1,Red-breasted Nuthatch
+Red-cockaded Woodpecker,91,red cockaded woodpecker,1,Red-cockaded Woodpecker
+Red Crossbill,310,red crossbill,0,Red Crossbill
+Red-eyed Vireo,163,red eyed vireo,1,Red-eyed Vireo
+Red-headed Woodpecker,356,red headed woodpecker,1,Red-headed Woodpecker
+Red-necked Grebe,45,red necked grebe,1,Red-necked Grebe
+Red Phalarope,55,red phalarope,0,Red Phalarope
+Red-shouldered Hawk,356,red shouldered hawk,1,Red-shouldered Hawk
+Red-tailed Hawk,356,red tailed hawk,1,Red-tailed Hawk
+Red-throated Loon,138,red throated loon,1,Red-throated Loon
+Red-winged Blackbird,356,red winged blackbird,1,Red-winged Blackbird
+Redhead,261,redhead,0,Redhead
+reported # birds,55,reported birds,0,reported # birds
+reported # species,55,reported species,0,reported # species
+Ring-billed Gull,356,ring billed gull,1,Ring-billed Gull
+Ring-necked Duck,288,ring necked duck,1,Ring-necked Duck
+Rock Pigeon,356,rock pigeon,0,Rock Pigeon
+Rose-breasted Grosbeak,163,rose breasted grosbeak,1,Rose-breasted Grosbeak
+Ross Goose,55,ross goose,0,Ross Goose
+Rough-legged Hawk,214,rough legged hawk,1,Rough-legged Hawk
+ROUGH-LEGGED HAWK,93,rough legged hawk,1,Rough-legged Hawk
+Ruby-crowned Kinglet,356,ruby crowned kinglet,1,Ruby-crowned Kinglet
+Ruby-th. Hummingbird,49,ruby th hummingbird,1,Ruby-th. Hummingbird
+Ruby-thr Hummingbird,46,ruby thr hummingbird,1,Ruby-thr Hummingbird
+Ruby-throated Hummingbird,172,ruby throated hummingbird,1,Ruby-throated Hummingbird
+RUBY-THROATED HUMMINGBIRD,93,ruby throated hummingbird,1,Ruby-throated Hummingbird
+Ruddy Duck,356,ruddy duck,0,Ruddy Duck
+Ruddy Turnstone,46,ruddy turnstone,0,Ruddy Turnstone
+Ruffed Grouse,68,ruffed grouse,0,Ruffed Grouse
+RUFOUS HUMMINGBIRD,93,rufous hummingbird,0,RUFOUS HUMMINGBIRD
+Rufous Hummingbird,55,rufous hummingbird,0,RUFOUS HUMMINGBIRD
+Rufous/Allen's Hummingbird,45,rufousallens hummingbird,0,Rufous/Allen's Hummingbird
+Rusty Blackbird,356,rusty blackbird,0,Rusty Blackbird
+Sanderling,95,sanderling,0,Sanderling
+Sandpiper sp,46,sandpiper sp,0,Sandpiper sp
+Savannah Sparrow,356,savannah sparrow,0,Savannah Sparrow
+Scarlet Tanager,256,scarlet tanager,0,Scarlet Tanager
+Scaup sp,46,scaup sp,0,Scaup sp
+Sedge Wren,356,sedge wren,0,Sedge Wren
+Semipalmated Plover,163,semipalmated plover,0,Semipalmated Plover
+Semipalmated Sandpiper,114,semipalmated sandpiper,0,Semipalmated Sandpiper
+Sharp-shinned Hawk,356,sharp shinned hawk,1,Sharp-shinned Hawk
+Short-billed Dowitcher,117,short billed dowitcher,1,Short-billed Dowitcher
+Short-eared Owl,100,short eared owl,1,Short-eared Owl
+SHORT-EARED OWL,93,short eared owl,1,Short-eared Owl
+Snow Goose,100,snow goose,0,Snow Goose
+Snowy Egret,163,snowy egret,0,Snowy Egret
+Solitary Sandpiper,163,solitary sandpiper,0,Solitary Sandpiper
+Song Sparrow,356,song sparrow,0,Song Sparrow
+Sora,163,sora,0,Sora
+Sparrow sp,46,sparrow sp,0,Sparrow sp
+Spotted Sandpiper,263,spotted sandpiper,0,Spotted Sandpiper
+SPOTTED SANDPIPER,93,spotted sandpiper,0,Spotted Sandpiper
+Summer Tanager,218,summer tanager,0,Summer Tanager
+Surf Scoter,45,surf scoter,0,Surf Scoter
+Swainson's Thrush,163,swainsons thrush,0,Swainson's Thrush
+Swainson's Warbler,114,swainsons warbler,0,Swainson's Warbler
+Swallow sp,46,swallow sp,0,Swallow sp
+Swallow-tailed Kite,68,swallow tailed kite,1,Swallow-tailed Kite
+Swamp Sparrow,356,swamp sparrow,0,Swamp Sparrow
+Tennessee Warbler,114,tennessee warbler,0,Tennessee Warbler
+Tern sp,46,tern sp,0,Tern sp
+Thrush sp,46,thrush sp,0,Thrush sp
+Tree Swallow,218,tree swallow,0,Tree Swallow
+Tri-Colored Heron,49,tri colored heron,1,Tri-Colored Heron
+Tri-colored Heron,49,tri colored heron,1,Tri-Colored Heron
+Tricolored Heron,68,tricolored heron,0,Tricolored Heron
+Tufted Titmouse,356,tufted titmouse,0,Tufted Titmouse
+Tundra Swan,193,tundra swan,0,Tundra Swan
+Turkey Vulture,356,turkey vulture,0,Turkey Vulture
+Umidentified Finch,45,umidentified finch,0,Umidentified Finch
+Unidentified Accipiter,100,unidentified accipiter,0,Unidentified Accipiter
+Unidentified Blackbird,100,unidentified blackbird,0,Unidentified Blackbird
+Unidentified Buteo,100,unidentified buteo,0,Unidentified Buteo
+Unidentified Duck,100,unidentified duck,0,Unidentified Duck
+Unidentified Falcon,55,unidentified falcon,0,Unidentified Falcon
+Unidentified Goose,45,unidentified goose,0,Unidentified Goose
+Unidentified Gull,100,unidentified gull,0,Unidentified Gull
+Unidentified Hawk,45,unidentified hawk,0,Unidentified Hawk
+Unidentified Kinglet,45,unidentified kinglet,0,Unidentified Kinglet
+Unidentified Loon,45,unidentified loon,0,Unidentified Loon
+Unidentified Merganser,100,unidentified merganser,0,Unidentified Merganser
+Unidentified Nuthatch,45,unidentified nuthatch,0,Unidentified Nuthatch
+Unidentified Passerine,55,unidentified passerine,0,Unidentified Passerine
+Unidentified sandpiper,45,unidentified sandpiper,0,Unidentified sandpiper
+Unidentified Scaup,100,unidentified scaup,0,Unidentified Scaup
+Unidentified Sparrow,100,unidentified sparrow,0,Unidentified Sparrow
+Unidentified Tern,45,unidentified tern,0,Unidentified Tern
+Unidentified Vulture,55,unidentified vulture,0,Unidentified Vulture
+Unidentified vulture,45,unidentified vulture,0,Unidentified Vulture
+Unidentified Woodpecker,55,unidentified woodpecker,0,Unidentified Woodpecker
+Unidentified Yellowlegs,55,unidentified yellowlegs,0,Unidentified Yellowlegs
+Upland Sandpiper,117,upland sandpiper,0,Upland Sandpiper
+Veery,163,veery,0,Veery
+Vesper Sparrow,356,vesper sparrow,0,Vesper Sparrow
+Virginia Rail,140,virginia rail,0,Virginia Rail
+VIRGINIA RAIL,93,virginia rail,0,Virginia Rail
+Virgnia Rail,49,virgnia rail,0,Virgnia Rail
+Warbling Vireo,163,warbling vireo,0,Warbling Vireo
+Waterthrush sp,46,waterthrush sp,0,Waterthrush sp
+Western Sandpiper,101,western sandpiper,0,Western Sandpiper
+Western Tanager,139,western tanager,0,Western Tanager
+Whimbrel,46,whimbrel,0,Whimbrel
+Whip-Poor-Will,49,whip poor will,2,Whip-Poor-Will
+Whip-poor-will,49,whip poor will,2,Whip-Poor-Will
+White-breasted Nuthatch,356,white breasted nuthatch,1,White-breasted Nuthatch
+White-crowned Sparrow,356,white crowned sparrow,1,White-crowned Sparrow
+White-eyed Vireo,263,white eyed vireo,1,White-eyed Vireo
+WHITE-EYED VIREO,93,white eyed vireo,1,White-eyed Vireo
+White Ibis,68,white ibis,0,White Ibis
+White-rumped Sandpiper,46,white rumped sandpiper,1,White-rumped Sandpiper
+White-throated Sparrow,356,white throated sparrow,1,White-throated Sparrow
+White-winged Crossbill,100,white winged crossbill,1,White-winged Crossbill
+White-winged Dove,55,white winged dove,1,White-winged Dove
+White-winged Scoter,91,white winged scoter,1,White-winged Scoter
+Wild Turkey,356,wild turkey,0,Wild Turkey
+Willet,46,willet,0,Willet
+WILLOW FLYCATCHER,68,willow flycatcher,0,WILLOW FLYCATCHER
+Willow Flycatcher,46,willow flycatcher,0,WILLOW FLYCATCHER
+Wilson's Plover,46,wilsons plover,0,Wilson's Plover
+Wilson's Snipe,356,wilsons snipe,0,Wilson's Snipe
+Wilson's Warbler,218,wilsons warbler,0,Wilson's Warbler
+Winter Wren,310,winter wren,0,Winter Wren
+Wood Duck,356,wood duck,0,Wood Duck
+Wood Thrush,163,wood thrush,0,Wood Thrush
+Worm-eating Warbler,163,worm eating warbler,1,Worm-eating Warbler
+Wt-throated Spar. X D-e Junco,55,wt throated spar x d e junco,2,Wt-throated Spar. X D-e Junco
+Yellow-bellied Flycatcher,114,yellow bellied flycatcher,1,Yellow-bellied Flycatcher
+Yellow-bellied Sapsucker,356,yellow bellied sapsucker,1,Yellow-bellied Sapsucker
+Yellow-billed Cuckoo,163,yellow billed cuckoo,1,Yellow-billed Cuckoo
+Yellow-breasted Chat,218,yellow breasted chat,1,Yellow-breasted Chat
+YELLOW-BREASTED CHAT,93,yellow breasted chat,1,Yellow-breasted Chat
+Yellow-cn. Night Heron,49,yellow cn night heron,1,Yellow-cn. Night Heron
+Yellow-crowned Night-Heron,114,yellow crowned night heron,2,Yellow-crowned Night-Heron
+Yellow-crowned Night Heron,49,yellow crowned night heron,1,Yellow-crowned Night-Heron
+Yellow-rumped (Myrtle) Warbler,161,yellow rumped myrtle warbler,1,Yellow-rumped (Myrtle) Warbler
+Yellow-rumped Warbler,195,yellow rumped warbler,1,Yellow-rumped Warbler
+Yellow-throated Vireo,218,yellow throated vireo,1,Yellow-throated Vireo
+Yellow-throated Warbler,311,yellow throated warbler,1,Yellow-throated Warbler
+Yellow Warbler,163,yellow warbler,0,Yellow Warbler
+Yellowlegs sp,46,yellowlegs sp,0,Yellowlegs sp
+YellowWarbler,49,yellowwarbler,0,YellowWarbler

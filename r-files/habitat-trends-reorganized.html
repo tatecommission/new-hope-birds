@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>New Hope Bird Alliance — Habitat Trends</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="habitat-trends-reorganized_files/libs/clipboard/clipboard.min.js"></script>
+<script src="habitat-trends-reorganized_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="habitat-trends-reorganized_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="habitat-trends-reorganized_files/libs/quarto-html/popper.min.js"></script>
+<script src="habitat-trends-reorganized_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="habitat-trends-reorganized_files/libs/quarto-html/anchor.min.js"></script>
+<link href="habitat-trends-reorganized_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="habitat-trends-reorganized_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="habitat-trends-reorganized_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="habitat-trends-reorganized_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="habitat-trends-reorganized_files/libs/bootstrap/bootstrap-917079515d91bccb85b543faf8aa8bb6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#background-and-methods-in-brief" id="toc-background-and-methods-in-brief" class="nav-link active" data-scroll-target="#background-and-methods-in-brief"><span class="header-section-number">1</span> Background and Methods in Brief</a></li>
+  <li><a href="#habitat-trends-and-estimated-percentage-changes" id="toc-habitat-trends-and-estimated-percentage-changes" class="nav-link" data-scroll-target="#habitat-trends-and-estimated-percentage-changes"><span class="header-section-number">2</span> Habitat trends and estimated percentage changes</a>
+  <ul class="collapse">
+  <li><a href="#durham" id="toc-durham" class="nav-link" data-scroll-target="#durham"><span class="header-section-number">2.1</span> Durham</a>
+  <ul class="collapse">
+  <li><a href="#spring" id="toc-spring" class="nav-link" data-scroll-target="#spring"><span class="header-section-number">2.1.1</span> Spring</a></li>
+  <li><a href="#winter" id="toc-winter" class="nav-link" data-scroll-target="#winter"><span class="header-section-number">2.1.2</span> Winter</a></li>
+  </ul></li>
+  <li><a href="#chapel-hill" id="toc-chapel-hill" class="nav-link" data-scroll-target="#chapel-hill"><span class="header-section-number">2.2</span> Chapel Hill</a>
+  <ul class="collapse">
+  <li><a href="#spring-1" id="toc-spring-1" class="nav-link" data-scroll-target="#spring-1"><span class="header-section-number">2.2.1</span> Spring</a></li>
+  <li><a href="#winter-1" id="toc-winter-1" class="nav-link" data-scroll-target="#winter-1"><span class="header-section-number">2.2.2</span> Winter</a></li>
+  </ul></li>
+  <li><a href="#jordan-lake" id="toc-jordan-lake" class="nav-link" data-scroll-target="#jordan-lake"><span class="header-section-number">2.3</span> Jordan Lake</a>
+  <ul class="collapse">
+  <li><a href="#spring-2" id="toc-spring-2" class="nav-link" data-scroll-target="#spring-2"><span class="header-section-number">2.3.1</span> Spring</a></li>
+  <li><a href="#winter-2" id="toc-winter-2" class="nav-link" data-scroll-target="#winter-2"><span class="header-section-number">2.3.2</span> Winter</a></li>
+  </ul></li>
+  <li><a href="#supplementary-zoomed-winter-comparisons" id="toc-supplementary-zoomed-winter-comparisons" class="nav-link" data-scroll-target="#supplementary-zoomed-winter-comparisons"><span class="header-section-number">2.4</span> Supplementary zoomed winter comparisons</a></li>
+  </ul></li>
+  <li><a href="#results-and-analysis" id="toc-results-and-analysis" class="nav-link" data-scroll-target="#results-and-analysis"><span class="header-section-number">3</span> Results and Analysis</a>
+  <ul class="collapse">
+  <li><a href="#overall-habitat-trends" id="toc-overall-habitat-trends" class="nav-link" data-scroll-target="#overall-habitat-trends"><span class="header-section-number">3.1</span> Overall Habitat Trends</a></li>
+  <li><a href="#grassland-bird-trends" id="toc-grassland-bird-trends" class="nav-link" data-scroll-target="#grassland-bird-trends"><span class="header-section-number">3.2</span> Grassland Bird Trends</a></li>
+  <li><a href="#wetland-and-coastal-bird-trends" id="toc-wetland-and-coastal-bird-trends" class="nav-link" data-scroll-target="#wetland-and-coastal-bird-trends"><span class="header-section-number">3.3</span> Wetland and Coastal Bird Trends</a></li>
+  <li><a href="#forest-birds-tundra-birds-and-habitat-generalists" id="toc-forest-birds-tundra-birds-and-habitat-generalists" class="nav-link" data-scroll-target="#forest-birds-tundra-birds-and-habitat-generalists"><span class="header-section-number">3.4</span> Forest Birds, Tundra Birds, and Habitat Generalists</a></li>
+  <li><a href="#differences-across-locations-and-seasons" id="toc-differences-across-locations-and-seasons" class="nav-link" data-scroll-target="#differences-across-locations-and-seasons"><span class="header-section-number">3.5</span> Differences Across Locations and Seasons</a></li>
+  <li><a href="#summary-of-findings" id="toc-summary-of-findings" class="nav-link" data-scroll-target="#summary-of-findings"><span class="header-section-number">3.6</span> Summary of Findings</a></li>
+  </ul></li>
+  <li><a href="#trend-analysis" id="toc-trend-analysis" class="nav-link" data-scroll-target="#trend-analysis"><span class="header-section-number">4</span> Trend Analysis</a>
+  <ul class="collapse">
+  <li><a href="#northern-bobwhite" id="toc-northern-bobwhite" class="nav-link" data-scroll-target="#northern-bobwhite"><span class="header-section-number">4.1</span> Northern Bobwhite</a></li>
+  <li><a href="#eastern-meadowlark" id="toc-eastern-meadowlark" class="nav-link" data-scroll-target="#eastern-meadowlark"><span class="header-section-number">4.2</span> Eastern Meadowlark</a></li>
+  <li><a href="#house-sparrow" id="toc-house-sparrow" class="nav-link" data-scroll-target="#house-sparrow"><span class="header-section-number">4.3</span> House Sparrow</a></li>
+  <li><a href="#bald-eagle" id="toc-bald-eagle" class="nav-link" data-scroll-target="#bald-eagle"><span class="header-section-number">4.4</span> Bald Eagle</a></li>
+  <li><a href="#black-vulture" id="toc-black-vulture" class="nav-link" data-scroll-target="#black-vulture"><span class="header-section-number">4.5</span> Black Vulture</a></li>
+  <li><a href="#chipping-sparrow" id="toc-chipping-sparrow" class="nav-link" data-scroll-target="#chipping-sparrow"><span class="header-section-number">4.6</span> Chipping Sparrow</a></li>
+  <li><a href="#great-blue-heron" id="toc-great-blue-heron" class="nav-link" data-scroll-target="#great-blue-heron"><span class="header-section-number">4.7</span> Great Blue Heron</a></li>
+  </ul></li>
+  <li><a href="#limitations-and-interpretation" id="toc-limitations-and-interpretation" class="nav-link" data-scroll-target="#limitations-and-interpretation"><span class="header-section-number">5</span> Limitations and interpretation</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">6</span> Conclusion</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="habitat-trends-reorganized.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+</div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">New Hope Bird Alliance — Habitat Trends</h1>
+<p class="subtitle lead">Observed bird counts by location, season, and habitat (1980 onward)</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Matthew Del Preto, Tate Commission, Sabrina Chen, Joel Ihm, Alex Chu </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="background-and-methods-in-brief" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Background and Methods in Brief</h1>
+<p>The New Hope Birds Project aims to study bird populations within the North Carolina Research Triangle. Our objective is to analyze trends in bird populations over several decades in various locations within the Research Triangle. In this, we can identify patterns pertaining to North Carolina birds based on their species and habitat types. Additionally, we aim to create an interactive trend visualization tool that can be deployed and accessed on the New Hope website. In this study, we looked at Durham, Chapel Hill, and Jordan Lake as locations of interest.</p>
+<p>To format and analyze the data, we used R as our primary language. First, we had to aggregate the Durham spring and winter excel sheets into two csv’s for each season to match the Jordan Lake and Chapel Hill data formatting. We did this by excluding any columns that didn’t give us any counts of bird populations. We then standardized each yearly data set and checked for duplicate species among the datasets. We then used a full join to combine all the datasets by species name, leaving us with only the counts for each species. To develop the habitat data spreadsheets, we grouped the species by habitats (Forest, grassland, aridland, wetland and coast, tundra, and habitat generalist). We mapped each bird species to habitats based on a species guide using a JSON file. From there, we calculated the population counts for each habitat type in an R file that pulled from the JSON formatting file.</p>
+<p>Two complementary displays are used. First, annual observed counts are plotted alongside LOESS smooths (span 0.75), with approximate pointwise 95% confidence bands produced by <code>geom_smooth()</code>. Second, percentage-change summaries compare fitted values at the first and last available years. For these summaries, LOESS is fitted to <code>log(count + 1)</code>, which avoids negative fitted counts on the transformed scale. The reported percentage change is <code>100 * (exp(fitted_end - fitted_start) - 1)</code>; it therefore compares fitted <strong>count + 1</strong> values, not untransformed observed counts.</p>
+<p>Approximate 95% percentile confidence intervals for the percentage-change estimates use <strong>500 residual bootstrap resamples</strong>: years stay fixed, residuals on the log-transformed scale are sampled with replacement, and LOESS is refitted. These intervals depend on the bootstrap assumptions and do not account for survey effort or potential serial correlation. The LOESS confidence bands and the percentage-change bootstrap intervals are different uncertainty summaries.</p>
+<p>A trendline app was also created through HTML. This app displays 6 trendlines (Durham, Chapel Hill, and Jordan Lake in spring and winter) for any species selected through the app. This app was used for the species analysis later in this report.</p>
+</section>
+<section id="habitat-trends-and-estimated-percentage-changes" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Habitat trends and estimated percentage changes</h1>
+<p>Each row pairs observed annual counts and their LOESS trend (left) with the fitted percentage change and its approximate 95% residual-bootstrap confidence interval (right) for the same location and season. Dots represent observed annual counts; shaded areas are approximate pointwise 95% confidence bands around the raw-count LOESS trends. The bands and bootstrap intervals describe different types of uncertainty. Negative fitted raw counts are smoothing artifacts, not negative bird counts. A percentage-change interval crossing zero includes both positive and negative fitted changes under the model and bootstrap procedure. Counts are not adjusted for survey effort.</p>
+<section id="durham" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="durham"><span class="header-section-number">2.1</span> Durham</h2>
+<section id="spring" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="spring"><span class="header-section-number">2.1.1</span> Spring</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/durham-spring-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Durham spring: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="winter" class="level3" data-number="2.1.2">
+<h3 data-number="2.1.2" class="anchored" data-anchor-id="winter"><span class="header-section-number">2.1.2</span> Winter</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/durham-winter-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Durham winter: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The Durham winter estimates include a particularly large fitted increase for wetland and coastal birds. A small fitted starting count can make a percentage change very large; the interval and unadjusted counts should be considered when interpreting it.</p>
+</section>
+</section>
+<section id="chapel-hill" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="chapel-hill"><span class="header-section-number">2.2</span> Chapel Hill</h2>
+<section id="spring-1" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="spring-1"><span class="header-section-number">2.2.1</span> Spring</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/chapel-spring-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Chapel Hill spring: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="winter-1" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2" class="anchored" data-anchor-id="winter-1"><span class="header-section-number">2.2.2</span> Winter</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/chapel-winter-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Chapel Hill winter: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Compare the spring and winter panels to see how the estimated direction and uncertainty differ among habitat groups. Intervals crossing zero include both positive and negative fitted changes.</p>
+</section>
+</section>
+<section id="jordan-lake" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="jordan-lake"><span class="header-section-number">2.3</span> Jordan Lake</h2>
+<section id="spring-2" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="spring-2"><span class="header-section-number">2.3.1</span> Spring</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/jordan-spring-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Jordan Lake spring: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="winter-2" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="winter-2"><span class="header-section-number">2.3.2</span> Winter</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/jordan-winter-comparison-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Jordan Lake winter: observed habitat trends and fitted percentage changes with approximate 95% confidence intervals.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Jordan Lake winter also shows a particularly large fitted increase for wetland and coastal birds. The supplementary view below makes smaller changes easier to compare, while the full-scale panel retains the complete interval.</p>
+</section>
+</section>
+<section id="supplementary-zoomed-winter-comparisons" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="supplementary-zoomed-winter-comparisons"><span class="header-section-number">2.4</span> Supplementary zoomed winter comparisons</h2>
+<p>Very large fitted increases for wetland and coastal birds stretch the horizontal scales in Durham and Jordan Lake winter. The following views restrict the display to −100% through +150% to make smaller differences easier to see. <strong>Bars and confidence intervals beyond these limits are clipped, not removed from the calculations.</strong> Refer to the full-scale figures above for their complete extent.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="habitat-trends-reorganized_files/figure-html/zoomed-winter-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Supplementary winter comparison on a restricted axis (−100% to +150%). Intervals extending beyond the display are clipped.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="results-and-analysis" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Results and Analysis</h1>
+<section id="overall-habitat-trends" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="overall-habitat-trends"><span class="header-section-number">3.1</span> Overall Habitat Trends</h2>
+<p>We analyzed bird count trends across six location–season combinations in Durham, Chapel Hill, and Jordan Lake from 1980 onward. Using LOESS regression, we examined changes in observed bird counts across habitat groups and estimated percentage changes with approximate 95% bootstrap confidence intervals.</p>
+<p>Overall, the results suggest that bird count trends differ across habitats, locations, and seasons. Grassland birds generally showed negative estimated changes, while wetland and coastal birds showed several positive changes. Forest birds, tundra birds, and habitat generalists displayed more variation across locations and seasons.</p>
+</section>
+<section id="grassland-bird-trends" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="grassland-bird-trends"><span class="header-section-number">3.2</span> Grassland Bird Trends</h2>
+<p>Grassland birds showed some of the most consistent negative trends across the study locations. The estimated percentage changes were generally negative in both spring and winter, suggesting that observed counts for this habitat group have decreased over the study period.</p>
+<p>Several confidence intervals were entirely below zero, providing stronger statistical evidence of negative fitted changes under the model. This pattern makes grassland birds an important group for further investigation.</p>
+<p>However, these results describe changes in observed counts rather than confirmed changes in bird populations.</p>
+</section>
+<section id="wetland-and-coastal-bird-trends" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="wetland-and-coastal-bird-trends"><span class="header-section-number">3.3</span> Wetland and Coastal Bird Trends</h2>
+<p>Wetland and coastal birds showed a different pattern, with positive estimated changes in several locations and seasons. Particularly large increases appeared in the Durham and Jordan Lake winter analyses.</p>
+<p>Some estimates were several thousand percent, although these should be interpreted cautiously. When fitted counts at the beginning of the study period are very small, even moderate increases in absolute counts can produce extremely large percentage changes.</p>
+<p>The wide confidence intervals for several wetland and coastal estimates also indicate substantial uncertainty. Therefore, these results suggest possible increases in observed counts but do not necessarily indicate equally large increases in actual bird populations.</p>
+</section>
+<section id="forest-birds-tundra-birds-and-habitat-generalists" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="forest-birds-tundra-birds-and-habitat-generalists"><span class="header-section-number">3.4</span> Forest Birds, Tundra Birds, and Habitat Generalists</h2>
+<p>Forest birds displayed mixed trends across the study locations. Some combinations showed negative estimated changes, while others showed relatively small positive changes. Several confidence intervals crossed zero, suggesting that the direction of change was uncertain.</p>
+<p>Tundra birds and habitat generalists also showed variation. Although several estimates were negative, the confidence intervals were not consistently below zero across all locations and seasons.</p>
+<p>These findings suggest that changes in observed bird counts are not uniform across all habitat groups.</p>
+</section>
+<section id="differences-across-locations-and-seasons" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="differences-across-locations-and-seasons"><span class="header-section-number">3.5</span> Differences Across Locations and Seasons</h2>
+<p>Comparing spring and winter results revealed differences in both the magnitude and direction of estimated changes. For example, wetland and coastal birds showed particularly large positive estimates in some winter datasets, while spring estimates were generally less extreme.</p>
+<p>Differences also appeared among Durham, Chapel Hill, and Jordan Lake, suggesting that local conditions or differences in data collection may influence the observed patterns.</p>
+<p>Because survey effort was not accounted for, these comparisons should be interpreted descriptively rather than as evidence of ecological causes.</p>
+</section>
+<section id="summary-of-findings" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="summary-of-findings"><span class="header-section-number">3.6</span> Summary of Findings</h2>
+<p>The analysis identified two particularly notable patterns: generally negative fitted changes for grassland birds and several positive fitted changes for wetland and coastal birds. Other habitat groups showed less consistent trends, with substantial uncertainty in some estimates.</p>
+<p>The confidence intervals help distinguish patterns with stronger statistical support from estimates that remain uncertain. Together, these results provide a starting point for identifying habitat groups that may benefit from additional monitoring and more detailed species-level analysis.</p>
+</section>
+</section>
+<section id="trend-analysis" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Trend Analysis</h1>
+<p>There are several species of interest that display clear trends among all habitats and seasons.</p>
+<section id="northern-bobwhite" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="northern-bobwhite"><span class="header-section-number">4.1</span> Northern Bobwhite</h2>
+<p>The northern bobwhite has shown the largest collapse in population counts over the years. Some of the largest decreasing trends are found in spring counts in Durham, which fell from 113 in 1974 to 1 in 2015, and winter counts in Jordan Lake, which fell from 55 in 1978 to 0 in 2021. Looking at the graphs as a whole, the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed the most consistent decreasing trends. However, other plots had spikes in population counts that eventually came down lower than the counts in the initial years, such as Chapel Hill Winter, which started at a count of 25 in 1962, came up to 155 in in 1976 and hovered around that metric for the following years, then came down all the way to 0 in 2024.</p>
+</section>
+<section id="eastern-meadowlark" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="eastern-meadowlark"><span class="header-section-number">4.2</span> Eastern Meadowlark</h2>
+<p>The eastern meadowlark also showed consistent downtrends in populations across the seasons and locations. Similar to the Northern Bobwhite, the Meadowlark’s Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed consistent decreases across the years but the other plots showed spikes in the curves of best fit.</p>
+</section>
+<section id="house-sparrow" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="house-sparrow"><span class="header-section-number">4.3</span> House Sparrow</h2>
+<p>Similar to the aforementioned species, the house sparrow showed consistent negative trends in its Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots but spikes in population counts among the Chapel Hill and Durham Winter plots. Chapel Hill Spring, in particular, had a large spike in counts from 1979 to 1988, with population counts around 250-340 around that time. Eventually, the population count came back to around its original count from 1952, which was 34, in the 2020s.</p>
+</section>
+<section id="bald-eagle" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="bald-eagle"><span class="header-section-number">4.4</span> Bald Eagle</h2>
+<p>The bald eagle showed a general uptrend in counts across all plots. For the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots, the curves of best fit show consistently increasing counts. However, the Durham Winter and Chapel Hill Spring plots show a relatively recent (mid-2010s) decline in counts after a consistent increase decades prior. Also, it is important to note that the Chapel Hill plots counted 0 bald eagles up until 1980, which affects how the trendline looks. However, ignoring those years prior to 1980, the Chapel Hill trendlines follow the other locations’ trendlines.</p>
+</section>
+<section id="black-vulture" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="black-vulture"><span class="header-section-number">4.5</span> Black Vulture</h2>
+<p>The black vulture showed a consistent increase in 5 of the 6 plots, as opposed to the prior species, which only showed consistent increases or decreases in 4 plots or less. The Durham Winter plot is the only plot that doesn’t show the counts continuing to increase, as the population seemingly peaks in the mid 2010s, with a count of 328 in 2016, and then starts to decrease in the following years, mainly after 2020.</p>
+</section>
+<section id="chipping-sparrow" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="chipping-sparrow"><span class="header-section-number">4.6</span> Chipping Sparrow</h2>
+<p>All three winter plots show a steep increase in the trend in the late 1990s to early 2000s. In the years prior, counts were very low and showed a stagnation in counts. The Chapel Hill Winter plot shows the steepest increase in counts, with a count of 63 in 1998 and 603 in 2020. As for the spring plots, the trends are a lot less steep. The Durham Spring curve shows a gradual decrease in counts, but it is hard to truly say as the residuals for each year vary greatly.</p>
+</section>
+<section id="great-blue-heron" class="level2" data-number="4.7">
+<h2 data-number="4.7" class="anchored" data-anchor-id="great-blue-heron"><span class="header-section-number">4.7</span> Great Blue Heron</h2>
+<p>All three spring plots show a steep increase in counts across a certain period. For Durham Spring, a steep increase is seen from the early 1990s to early 2000s. For the Jordan Lake and Chapel Hill Spring plots, a sharp incline can be seen from the late 1990s to the early 2010s. As for the winter plots, only the Durham Winter plot shows a steep incline from the late 1970s to early 1990s. It is interesting to note that the Durham and Chapel Hill plots have similar shapes in trends across their respective seasons. For instance, the Chapel Hill plots both have counts that hover at the lower ranges until the 1980s and on, where they peak and then eventually fall down, creating a concave down trend shape.</p>
+</section>
+</section>
+<section id="limitations-and-interpretation" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Limitations and interpretation</h1>
+<ol type="1">
+<li><strong>Survey effort:</strong> The counts are not adjusted for variation in observation effort, coverage, or detection probability. They should not be interpreted directly as population estimates.</li>
+<li><strong>Zero and unusual observations:</strong> Some habitat series contain many zero counts. Jordan Lake spring reportedly has an all-zero year in 2020; the team should verify whether this represents a genuine count or a missing-data/reporting issue.</li>
+<li><strong>Smoothing assumptions:</strong> LOESS is descriptive and may be unstable near the beginning and end of a series. Raw-count LOESS may produce negative fitted values near zero, while log-scale LOESS avoids that particular artifact.</li>
+<li><strong>Percentage-change scale:</strong> Changes are calculated from fitted <code>count + 1</code> values. When the baseline is small, the resulting percentage may be very large and should not be equated with a comparable change in actual bird populations.</li>
+<li><strong>Bootstrap uncertainty:</strong> Residual bootstrapping assumes the sampled residuals are suitable for resampling. It does not account for serial correlation, changing variance, survey effort, or other possible biases. The displayed 95% intervals are approximate model-based summaries.</li>
+<li><strong>Missing estimates:</strong> All-zero habitat groups or series with too few usable observations are omitted from percentage-change figures. Their absence does not mean the habitat is unimportant or unchanged.</li>
+<li><strong>Comparison to published figures:</strong> These are local habitat-group count summaries, not continent-wide abundance changes or the proportion of species declining. The results are therefore not directly comparable to those different measures.</li>
+</ol>
+</section>
+<section id="conclusion" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Conclusion</h1>
+<p>The combined LOESS and percentage-change figures provide complementary views of habitat-level bird observations in Durham, Chapel Hill, and Jordan Lake. The most consistent descriptive signal is negative fitted change for grassland birds, while some wetland and coastal groups show large positive estimates, especially in winter. These results are useful for prioritizing further investigation, but interpreting them as changes in bird populations requires additional validation and, ideally, adjustments for survey effort.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
