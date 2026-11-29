@@ -15,7 +15,7 @@ The New Hope Birds Project aims to study bird populations within the North Carol
 
 To format and analyze the data, we used R as our primary language. First, we had to aggregate the Durham spring and winter excel sheets into two csv’s for each season to match the Jordan Lake and Chapel Hill data formatting. We did this by excluding any columns that didn’t give us any counts of bird populations. We then standardized each yearly data set and checked for duplicate species among the datasets. We then used a full join to combine all the datasets by species name, leaving us with only the counts for each species. To develop the habitat data spreadsheets, we grouped the species by habitats (Forest, grassland, aridland, wetland and coast, tundra, and habitat generalist). We mapped each bird species to habitats based on a species guide using a JSON file. From there, we calculated the population counts for each habitat type in an R file that pulled from the JSON formatting file.
 
-Two complementary displays are used. First, annual observed counts are plotted alongside LOESS smooths (span 0.75), with approximate pointwise 95% confidence bands produced by `geom_smooth()`. Second, percentage-change summaries compare fitted values at the first and last available years. For these summaries, LOESS is fitted to `log(count + 1)`, which avoids negative fitted counts on the transformed scale. The reported percentage change is `100 * (exp(fitted_end - fitted_start) - 1)`; it therefore compares fitted **count + 1** values, not untransformed observed counts.
+Two complementary displays are used. First, annual observed counts are plotted alongside LOESS smooths (span 0.75), with approximate pointwise 95% confidence bands produced by `geom_smooth()`. Second, percentage-change summaries compare fitted values at the first and last available years. For these summaries, LOESS is fitted to log(count + 1), allowing percentage changes to be calculated from positive fitted count + 1 values after back-transformation. The reported percentage change is `100 * (exp(fitted_end - fitted_start) - 1)`; it therefore compares fitted **count + 1** values, not untransformed observed counts.
 
 Approximate 95% percentile confidence intervals for the percentage-change estimates use **500 residual bootstrap resamples**: years stay fixed, residuals on the log-transformed scale are sampled with replacement, and LOESS is refitted. These intervals depend on the bootstrap assumptions and do not account for survey effort or potential serial correlation. The LOESS confidence bands and the percentage-change bootstrap intervals are different uncertainty summaries.
 
@@ -45,6 +45,14 @@ if (!dir.exists(data_dir)) stop("Cannot find habitat_data. Place this QMD in the
 dir.create("habitat-trend-plots", showWarnings = FALSE)
 
 read_habitat <- function(location, season) {
+  if (location == "jordan_lake_adjusted") {
+  return(read_adjusted_habitat("jordan_lake"))}
+  if (location == "durham_adjusted") {
+    return(read_adjusted_habitat("durham"))}
+  if (location == "combined_adjusted") {
+    return(read_combined_adjusted())}
+  if (location == "combined") {
+  return(read_combined_habitat(season))}
   file <- file.path(data_dir, paste0(location, "_", season, "_habitat.csv"))
   if (!file.exists(file)) stop("Missing data file: ", file)
   read.csv(file, check.names = FALSE) |>
@@ -58,6 +66,140 @@ read_habitat <- function(location, season) {
     arrange(habitat, year)
 }
 
+
+read_adjusted_habitat <- function(location) {
+
+  if (location == "jordan_lake") {
+    raw <- read_csv(
+      file.path(data_dir, "../data/winter/jordan_lake_winter_final.csv"),
+      show_col_types = FALSE
+    )
+
+    species <- "Ring-billed Gull"
+    habitat_name <- "Wetland and coastal birds"
+
+    species_counts <- raw |>
+      filter(`COMMON NAME` == species) |>
+      pivot_longer(
+        cols = matches("^\\d{4}$"),
+        names_to = "year",
+        values_to = "species_count"
+      )
+
+  } else if (location == "durham") {
+    raw <- read_csv(
+      file.path(
+        data_dir,
+        "../data/winter/Durham-1968-2023-winter.xlsx - DURCBC.csv"
+      ),
+      col_names = FALSE,
+      show_col_types = FALSE,
+      col_types = cols(.default = col_character())
+    )
+
+    headers <- unlist(raw[4, ], use.names = FALSE)
+    year_cols <- which(grepl("^\\d{4}$", headers))
+
+    raw <- raw[-(1:5), c(3, year_cols)]
+    names(raw) <- c("species", headers[year_cols])
+
+    species <- "Red-winged Blackbird"
+    habitat_name <- "Habitat generalists"
+
+    species_counts <- raw |>
+      filter(.data$species == "Red-winged Blackbird") |>
+      pivot_longer(
+        cols = -species,
+        names_to = "year",
+        values_to = "species_count"
+      )
+
+  } else {
+    stop("Unsupported location")
+  }
+
+  species_counts <- species_counts |>
+    transmute(
+      year = as.integer(year),
+      species_count = as.numeric(species_count)
+    )
+
+  stopifnot(!anyDuplicated(species_counts$year))
+
+  adjusted <- read_habitat(location, "winter") |>
+    left_join(species_counts, by = "year")
+
+  target <- adjusted$habitat == habitat_name
+
+  stopifnot(
+    all(!is.na(adjusted$species_count[target])),
+    all(adjusted$count[target] >=
+          adjusted$species_count[target])
+  )
+
+  adjusted |>
+    mutate(
+      count = if_else(
+        habitat == habitat_name,
+        count - species_count,
+        count
+      )
+    ) |>
+    select(year, habitat, count)
+}
+
+
+read_combined_adjusted <- function() {
+
+  bind_rows(
+    read_adjusted_habitat("jordan_lake") |>
+      mutate(location = "jordan_lake"),
+
+    read_adjusted_habitat("durham") |>
+      mutate(location = "durham"),
+
+    read_habitat("chapel_hill", "winter") |>
+      mutate(location = "chapel_hill")
+  ) |>
+    group_by(year, habitat) |>
+    filter(
+      n_distinct(location) == 3,
+      n() == 3,
+      all(!is.na(count))
+    ) |>
+    summarise(
+      count = sum(count),
+      .groups = "drop"
+    ) |>
+    arrange(habitat, year)
+}
+
+
+read_combined_habitat <- function(season) {
+  regions <- c("durham", "chapel_hill", "jordan_lake")
+
+  combined <- map_dfr(regions, function(region) {
+    read_habitat(region, season) |>
+      mutate(location = region)
+  })
+
+  # Exclude Jordan Lake's missing 2020 spring survey
+  if (season == "spring") {
+    combined <- combined |>
+      filter(year != 2020)
+  }
+
+  # Sum counts only when all three regions have data
+  combined |>
+    group_by(year, habitat) |>
+    filter(n_distinct(location) == 3,
+           n() == 3,
+           all(!is.na(count))) |>
+    summarise(count = sum(count), .groups = "drop") |>
+    arrange(habitat, year)
+}
+
+
 locations <- tibble(
   location = c("durham", "durham", "chapel_hill", "chapel_hill", "jordan_lake", "jordan_lake"),
   season = c("spring", "winter", "spring", "winter", "spring", "winter"),
@@ -67,7 +209,7 @@ locations <- tibble(
 
 # Habitat trends and estimated percentage changes
 
-Each row pairs observed annual counts and their LOESS trend (left) with the fitted percentage change and its approximate 95% residual-bootstrap confidence interval (right) for the same location and season. Dots represent observed annual counts; shaded areas are approximate pointwise 95% confidence bands around the raw-count LOESS trends. The bands and bootstrap intervals describe different types of uncertainty. Negative fitted raw counts are smoothing artifacts, not negative bird counts. A percentage-change interval crossing zero includes both positive and negative fitted changes under the model and bootstrap procedure. Counts are not adjusted for survey effort.
+Each row pairs observed annual bird counts and their LOESS trend (left) with the estimated percentage change and its approximate 95% bootstrap confidence interval (right). Dots represent observed annual counts, while the shaded areas represent approximate 95% pointwise confidence bands around the fitted trend lines. The horizontal error bars show the uncertainty surrounding each estimated percentage change. Shorter error bars indicate more precise estimates. When an error bar lies entirely above or below zero, there is stronger statistical evidence of an increase or decrease, respectively. When an error bar crosses zero, the direction of change is less certain. Habitat groups with all-zero counts or insufficient usable observations are omitted from the percentage-change panels. Negative fitted bird counts are smoothing artifacts rather than actual negative counts. These results are not adjusted for survey effort and should be interpreted as changes in observed bird counts rather than actual population sizes.
 
 ```{r}
 #| label: trend-function
@@ -136,6 +278,8 @@ calculate_change <- function(data, n_boot = 500) {
     return(tibble(change = change, lower = NA_real_, upper = NA_real_))
   }
 
+  set.seed(1234)
+  
   boot_changes <- replicate(n_boot, {
     boot_data <- data
     boot_data$log_count <- fitted_values + sample(residual_values, length(residual_values), replace = TRUE)
@@ -191,13 +335,37 @@ make_clean_plot <- function(data, title, zoom = FALSE) {
   p
 }
 
+
 show_pair <- function(left, right) {
+  larger_text <- theme(
+    plot.title = element_text(size = 18, face = "bold"),
+    plot.subtitle = element_text(size = 14),
+    axis.title = element_text(size = 15),
+    axis.text = element_text(size = 13),
+    axis.text.y = element_text(size = 13),
+    legend.title = element_text(size = 12),
+    legend.text = element_text(size = 12),
+    plot.caption = element_text(size = 10)
+  )
+
+left <- left + larger_text +
+  guides(
+    fill = "none",
+    colour = guide_legend(ncol = 2)
+  ) +
+  theme(
+    legend.title = element_blank(),
+    legend.text = element_text(size = 11)
+  )
+right <- right + larger_text
+
   grid.newpage()
   pushViewport(viewport(layout = grid.layout(1, 2)))
   print(left, vp = viewport(layout.pos.row = 1, layout.pos.col = 1))
   print(right, vp = viewport(layout.pos.row = 1, layout.pos.col = 2))
   popViewport()
 }
+
 ```
 
 
@@ -320,6 +488,130 @@ show_pair(
 ```
 
 Jordan Lake winter also shows a particularly large fitted increase for wetland and coastal birds. The supplementary view below makes smaller changes easier to compare, while the full-scale panel retains the complete interval.
+
+
+## Combined Regional Trends
+
+The following figures combine observed bird counts across Durham, Chapel Hill, and Jordan Lake. Only habitat-year observations with available counts from all three regions are included. Spring 2020 is excluded because Jordan Lake did not conduct a spring survey that year.
+
+### Spring
+
+```{r}
+#| label: combined-spring-comparison
+#| fig-width: 12
+#| fig-height: 5
+#| out-width: "100%"
+#| fig-pos: "H"
+#| fig-cap: "Combined spring habitat trends and estimated percentage changes across all three regions."
+
+show_pair(
+  plot_habitat("combined", "spring", "Observed trends"),
+  make_clean_plot(
+    get_change_results("combined", "spring"),
+    "Estimated percentage change"
+  )
+)
+```
+
+### Winter
+
+```{r}
+#| label: combined-winter-comparison
+#| fig-width: 12
+#| fig-height: 5
+#| out-width: "100%"
+#| fig-pos: "H"
+#| fig-cap: "Combined winter habitat trends and estimated percentage changes across all three regions."
+
+show_pair(
+  plot_habitat("combined", "winter", "Observed trends"),
+  make_clean_plot(
+    get_change_results("combined", "winter"),
+    "Estimated percentage change"
+  )
+)
+```
+
+
+## Sensitivity analysis: exceptionally abundant species
+
+We examined all six regional and seasonal datasets for species with annual observed counts of at least 10,000. Two species met this threshold: Ring-billed Gull in Jordan Lake winter and Red-winged Blackbird in Durham winter.
+
+Ring-billed Gulls reached 65,000 individuals in 2010, accounting for 94.4% of the observed wetland and coastal bird count that year. Red-winged Blackbirds reached 12,337 individuals in 1994, accounting for 87.1% of the observed habitat generalist count.
+
+The following figures exclude these species across all years in their respective locations to examine how strongly individual species influence overall habitat trends. These exclusions are intended as a sensitivity analysis rather than a correction of the original data.
+
+### Jordan Lake winter excluding Ring-billed Gull
+
+```{r}
+#| label: jordan-winter-adjusted
+#| fig-width: 12
+#| fig-height: 5
+#| out-width: "100%"
+#| fig-pos: "H"
+#| fig-cap: "Jordan Lake winter excluding Ring-billed Gull due to repeated exceptionally high counts."
+
+show_pair(
+  plot_habitat(
+    "jordan_lake_adjusted", "winter",
+    "Observed trends"
+  ),
+  make_clean_plot(
+    get_change_results("jordan_lake_adjusted", "winter"),
+    "Estimated percentage change"
+  )
+)
+```
+
+### Durham winter excluding Red-winged Blackbird
+
+```{r}
+#| label: durham-winter-adjusted
+#| fig-width: 12
+#| fig-height: 5
+#| out-width: "100%"
+#| fig-pos: "H"
+#| fig-cap: "Durham winter excluding Red-winged Blackbird due to an exceptionally high count in 1994."
+
+show_pair(
+  plot_habitat(
+    "durham_adjusted", "winter",
+    "Observed trends"
+  ),
+  make_clean_plot(
+    get_change_results("durham_adjusted", "winter"),
+    "Estimated percentage change"
+  )
+)
+```
+
+### Combined winter excluding both species
+
+```{r}
+#| label: combined-winter-adjusted
+#| fig-width: 12
+#| fig-height: 5
+#| out-width: "100%"
+#| fig-pos: "H"
+#| fig-cap: "Combined winter trends excluding Ring-billed Gull from Jordan Lake and Red-winged Blackbird from Durham."
+
+show_pair(
+  plot_habitat(
+    "combined_adjusted", "winter",
+    "Observed trends"
+  ),
+  make_clean_plot(
+    get_change_results("combined_adjusted", "winter"),
+    "Estimated percentage change"
+  )
+)
+```
+
+### Interpretation of sensitivity analysis
+
+Removing Ring-billed Gulls reduced the estimated increase in wetland and coastal bird counts in Jordan Lake from 2,324% to 1,083%. However, the confidence interval remained entirely above zero, suggesting that the increase was not entirely driven by this species. Removing Red-winged Blackbirds from Durham changed the estimated percentage change for habitat generalists from a 15.6% increase to a 4.78% decrease, although both confidence intervals crossed zero.
+
+In the combined winter analysis, the estimated increase in wetland and coastal bird counts decreased from 1,441% to 990% after both species were excluded. Grassland birds continued to show a 91.3% decline. These results suggest that the overall decline in grassland birds and increase in wetland and coastal birds remain consistent even after excluding the two exceptionally abundant species.
 
 ## Supplementary zoomed winter comparisons
 
