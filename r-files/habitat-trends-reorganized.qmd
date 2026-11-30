@@ -710,8 +710,8 @@ All three spring plots show a steep increase in counts across a certain period. 
 
 # Limitations and interpretation
 
-1. **Survey effort:** The counts are not adjusted for variation in observation effort, coverage, or detection probability. They should not be interpreted directly as population estimates.
-2. **Zero and unusual observations:** Some habitat series contain many zero counts. Jordan Lake spring reportedly has an all-zero year in 2020; the team should verify whether this represents a genuine count or a missing-data/reporting issue.
+1. **Survey effort:** The counts are not adjusted for variation in observation effort, coverage, or detection probability. Additionally, the number of observers and survey counts are not always available during the period of interest. Therefore, the counts should not be interpreted directly as population estimates.
+2. **Zero and unusual observations:** Some habitat series contain many zero counts. Jordan Lake did not do its spring count in 2020 due to the COVID-19 pandemic.
 3. **Smoothing assumptions:** LOESS is descriptive and may be unstable near the beginning and end of a series. Raw-count LOESS may produce negative fitted values near zero, while log-scale LOESS avoids that particular artifact.
 4. **Percentage-change scale:** Changes are calculated from fitted `count + 1` values. When the baseline is small, the resulting percentage may be very large and should not be equated with a comparable change in actual bird populations.
 5. **Bootstrap uncertainty:** Residual bootstrapping assumes the sampled residuals are suitable for resampling. It does not account for serial correlation, changing variance, survey effort, or other possible biases. The displayed 95% intervals are approximate model-based summaries.
@@ -721,3 +721,344 @@ All three spring plots show a steep increase in counts across a certain period. 
 # Conclusion
 
 The combined LOESS and percentage-change figures provide complementary views of habitat-level bird observations in Durham, Chapel Hill, and Jordan Lake. The most consistent descriptive signal is negative fitted change for grassland birds, while some wetland and coastal groups show large positive estimates, especially in winter. These results are useful for prioritizing further investigation, but interpreting them as changes in bird populations requires additional validation and, ideally, adjustments for survey effort.
+
+# Appendix 
+**Grassland birds:**  
+Bobolink  
+Clay-colored Sparrow  
+Dickcissel  
+Eastern Kingbird  
+Eastern Meadowlark  
+Grasshopper Sparrow  
+Henslow's Sparrow  
+Horned Lark  
+Loggerhead Shrike  
+Savannah Sparrow  
+Sedge Wren  
+Upland Sandpiper  
+Vesper Sparrow  
+
+**Forest birds:**  
+"Brewster's" Warbler  
+Acadian Flycatcher  
+Alder Flycatcher  
+American Goldfinch  
+American Redstart  
+American Robin  
+American Woodcock  
+Bachman's Sparrow  
+Baltimore Oriole  
+Barred Owl  
+Bay-breasted Warbler  
+Black-and-white Warbler  
+Black-billed Cuckoo  
+Black-throated Blue Warbler  
+Black-throated Green Warbler  
+Blackburnian Warbler  
+Blackpoll Warbler  
+Blue Grosbeak  
+Blue Jay  
+Blue-headed Vireo  
+Blue-winged Warbler  
+Broad-winged Hawk  
+Brown Creeper  
+Brown Thrasher  
+Brown-headed Nuthatch  
+Canada Warbler  
+Cape May Warbler  
+Carolina Chickadee  
+Carolina Wren  
+Cedar Waxwing  
+Cerulean Warbler  
+Chestnut-sided Warbler  
+Chimney Swift  
+Chipping Sparrow  
+Chuck-will's-widow  
+Connecticut Warbler  
+Cooper's Hawk  
+Dark-eyed Junco  
+Downy Woodpecker  
+Eastern Bluebird  
+Eastern Phoebe  
+Eastern Screech-Owl  
+Eastern Towhee  
+Eastern Whip-poor-will  
+Eastern Wood-Pewee  
+Evening Grosbeak  
+Field Sparrow  
+Fox Sparrow  
+Golden-crowned Kinglet  
+Golden-winged Warbler  
+Gray Catbird  
+Gray Flycatcher  
+Gray-cheeked Thrush  
+Great Crested Flycatcher  
+Hairy Woodpecker  
+Hermit Thrush  
+Hooded Warbler  
+House Wren  
+Indigo Bunting  
+Kentucky Warbler  
+Least Flycatcher  
+Lincoln's Sparrow  
+Louisiana Waterthrush  
+Magnolia Warbler  
+Mississippi Kite  
+Nashville Warbler  
+Northern Bobwhite  
+Northern Cardinal  
+Northern Flicker  
+Northern Parula  
+Northern Saw-whet Owl  
+Northern Waterthrush  
+Olive-sided Flycatcher  
+Orange-crowned Warbler  
+Orchard Oriole  
+Ovenbird  
+Painted Bunting  
+Palm Warbler  
+Philadelphia Vireo  
+Pileated Woodpecker  
+Pine Siskin  
+Pine Warbler  
+Prairie Warbler  
+Prothonotary Warbler  
+Purple Finch  
+Red Crossbill  
+Red-bellied Woodpecker  
+Red-breasted Nuthatch  
+Red-cockaded Woodpecker  
+Red-eyed Vireo  
+Red-headed Woodpecker  
+Red-shouldered Hawk  
+Rose-breasted Grosbeak  
+Ruby-crowned Kinglet  
+Ruby-throated Hummingbird  
+Ruffed Grouse  
+Rufous Hummingbird  
+Rusty Blackbird  
+Scarlet Tanager  
+Sharp-shinned Hawk  
+Summer Tanager  
+Swainson's Thrush  
+Swainson's Warbler  
+Swallow-tailed Kite  
+Tennessee Warbler  
+Tufted Titmouse  
+Veery  
+Warbling Vireo  
+Western Tanager  
+White-breasted Nuthatch  
+White-eyed Vireo  
+White-throated Sparrow  
+White-throated Sparrow x Dark-eyed Junco  
+White-winged Crossbill  
+Wild Turkey  
+Willow Flycatcher  
+Wilson's Warbler  
+Winter Wren  
+Wood Thrush  
+Worm-eating Warbler  
+Yellow Warbler  
+Yellow-bellied Flycatcher  
+Yellow-bellied Sapsucker  
+Yellow-billed Cuckoo  
+Yellow-breasted Chat  
+Yellow-rumped Warbler  
+Yellow-throated Vireo  
+Yellow-throated Warbler  
+
+**Aridland birds:**  
+Bewick's Wren  
+White-winged Dove  
+
+**Wetland and coastal birds:**  
+American Bittern  
+American Black Duck  
+American Coot  
+American White Pelican  
+American Wigeon  
+Anhinga  
+Bald Eagle  
+Belted Kingfisher  
+Black Tern  
+Black-crowned Night-Heron  
+Blue-winged Teal  
+Bonaparte's Gull  
+Bufflehead  
+Canada Goose  
+Canvasback  
+Caspian Tern  
+Cattle Egret  
+Common Gallinule  
+Common Goldeneye  
+Common Loon  
+Common Merganser  
+Common Tern  
+Double-crested Cormorant  
+Eared Grebe  
+Forster's Tern  
+Gadwall  
+Glaucous Gull  
+Glossy Ibis  
+Great Black-backed Gull  
+Great Blue Heron  
+Great Egret  
+Greater Yellowlegs  
+Green Heron  
+Green-winged Teal  
+Herring Gull  
+Hooded Merganser  
+Horned Grebe  
+Iceland Gull  
+King Rail  
+Laughing Gull  
+Least Bittern  
+Least Sandpiper  
+Lesser Black-backed Gull  
+Lesser Scaup  
+Lesser Yellowlegs  
+Little Blue Heron  
+Mallard  
+Marsh Wren  
+Mute Swan  
+Northern Pintail  
+Northern Shoveler  
+Osprey  
+Pied-billed Grebe  
+Red-necked Grebe  
+Redhead  
+Ring-billed Gull  
+Ring-necked Duck  
+Ruddy Duck  
+Short-billed Dowitcher  
+Snowy Egret  
+Solitary Sandpiper  
+Sora  
+Spotted Sandpiper  
+Surf Scoter  
+Swamp Sparrow  
+Tricolored Heron  
+Virginia Rail  
+White Ibis  
+White-winged Scoter  
+Willet  
+Wilson's Plover  
+Wilson's Snipe  
+Wood Duck  
+Yellow-crowned Night-Heron  
+
+**Tundra birds:**  
+American Pipit  
+American Tree Sparrow  
+Black Scoter  
+Black-bellied Plover  
+Common Redpoll  
+Dunlin  
+Greater Scaup  
+Greater White-fronted Goose  
+Harris's Sparrow  
+Lapland Longspur  
+Long-tailed Duck  
+Pectoral Sandpiper  
+Red Phalarope  
+Red-breasted Merganser  
+Red-throated Loon  
+Ross's Goose  
+Rough-legged Hawk  
+Ruddy Turnstone  
+Sanderling  
+Semipalmated Plover  
+Semipalmated Sandpiper  
+Snow Goose  
+Tundra Swan  
+Western Sandpiper  
+Whimbrel  
+White-rumped Sandpiper  
+
+**Habitat generalists:**  
+American Crow  
+American Kestrel  
+Bank Swallow  
+Barn Owl  
+Barn Swallow  
+Black Vulture  
+Blue-gray Gnatcatcher  
+Brewer's Blackbird  
+Brown-headed Cowbird  
+Cliff Swallow  
+Common Grackle  
+Common Nighthawk  
+Common Raven  
+Common Yellowthroat  
+European Starling  
+Fish Crow  
+Great Horned Owl  
+House Finch  
+House Sparrow  
+Killdeer  
+Merlin  
+Mourning Dove  
+Northern Harrier  
+Northern Mockingbird  
+Northern Rough-winged Swallow  
+Peregrine Falcon  
+Purple Martin  
+Red-tailed Hawk  
+Red-winged Blackbird  
+Rock Pigeon  
+Short-eared Owl  
+Song Sparrow  
+Tree Swallow  
+Turkey Vulture  
+White-crowned Sparrow  
+
+**Unresolved identifications (not a habitat category):**  
+Accipiter sp  
+Blackbird sp  
+Buteo sp  
+Crow sp  
+Dowitcher sp  
+Duck sp  
+Empidonax sp  
+Falcon sp  
+Flycatcher sp  
+Gull sp  
+Hawk sp  
+Hummingbird sp  
+Ibis sp  
+Kinglet sp  
+Night-Heron sp  
+Owl sp  
+Rail sp  
+Rufous/Allen's Hummingbird  
+Sandpiper sp  
+Scaup sp  
+Sparrow sp  
+Swallow sp  
+Tern sp  
+Thrush sp  
+Umidentified Finch  
+Unidentified Accipiter  
+Unidentified Blackbird  
+Unidentified Buteo  
+Unidentified Duck  
+Unidentified Falcon  
+Unidentified Goose  
+Unidentified Gull  
+Unidentified Hawk  
+Unidentified Kinglet  
+Unidentified Loon  
+Unidentified Merganser  
+Unidentified Nuthatch  
+Unidentified Passerine  
+Unidentified sandpiper  
+Unidentified Scaup  
+Unidentified Sparrow  
+Unidentified Tern  
+Unidentified vulture  
+Unidentified Vulture  
+Unidentified Woodpecker  
+Unidentified Yellowlegs  
+Waterthrush sp  
+Yellowlegs sp  

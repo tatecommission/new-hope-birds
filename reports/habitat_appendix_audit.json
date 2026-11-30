@@ -1,0 +1,1457 @@
+{
+  "final_sources": [
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/chapel_hill_spring_final.csv",
+      "sheet": null,
+      "header_row": 1
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/durham_spring_final.csv",
+      "sheet": null,
+      "header_row": 1
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/jordan_lake_spring_final.csv",
+      "sheet": null,
+      "header_row": 1
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/winter/chapel_hill_winter_final.csv",
+      "sheet": null,
+      "header_row": 1
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/winter/jordan_lake_winter_final.csv",
+      "sheet": null,
+      "header_row": 1
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/winter/Durham-1968-2023-winter.xlsx - DURCBC.csv",
+      "sheet": "DURCBC",
+      "header_row": 4,
+      "species_rows": "6:183",
+      "designation": "User-designated sixth final source"
+    }
+  ],
+  "excel_workbooks_checked": [
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Chapel-Hill-1952-2024-spring.xlsx",
+      "sheets": "CHBCSC"
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-1974-2015-spring.xls",
+      "sheets": ["field", "PROW", "PIWA", "EAME", "DURSBC"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2016-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2017-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2018-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2019-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2020-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2021-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Durham-2022-spring.xls",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/spring/Jordan-Lake-1977-2022-spring.xlsx",
+      "sheets": "JLSBC"
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/winter/Chapel-Hill-1923-2023-winter.xlsx",
+      "sheets": ["Sheet1", "Sheet2", "Sheet3"]
+    },
+    {
+      "file": "/Users/henryihm/new-hope-birds/data/winter/Jordan-Lake-1977-2022-winter.xlsx",
+      "sheets": "JLCBC"
+    }
+  ],
+  "original_labels": 390,
+  "distinct_assigned_entries": 278,
+  "manuscript_matches": [
+    {
+      "species": "Acadian Flycatcher",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Alder Flycatcher",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "American Bittern",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "American Black Duck",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "American Coot",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "American Crow",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "American Goldfinch",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "American Kestrel",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "American Pipit",
+      "biome": "Arctic Tundra",
+      "page": 1
+    },
+    {
+      "species": "American Redstart",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "American Robin",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "American Tree Sparrow",
+      "biome": "Arctic Tundra",
+      "page": 1
+    },
+    {
+      "species": "American White Pelican",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "American Wigeon",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "American Woodcock",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Anhinga",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Bachman's Sparrow",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Bald Eagle",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Baltimore Oriole",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Bank Swallow",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Barn Owl",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Barn Swallow",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Barred Owl",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "Bay-breasted Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Belted Kingfisher",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Bewick's Wren",
+      "biome": "Aridlands",
+      "page": 1
+    },
+    {
+      "species": "Black-throated Blue Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Black Scoter",
+      "biome": "Arctic Tundra",
+      "page": 1
+    },
+    {
+      "species": "Black Tern",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Black Vulture",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Black-and-white Warbler",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Black-bellied Plover",
+      "biome": "Arctic Tundra",
+      "page": 1
+    },
+    {
+      "species": "Black-billed Cuckoo",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Black-crowned Night-Heron",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Black-throated Green Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Blackburnian Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Blackpoll Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Blue Grosbeak",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "Blue Jay",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Blue-gray Gnatcatcher",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Blue-headed Vireo",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Blue-winged Teal",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Blue-winged Warbler",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Bobolink",
+      "biome": "Grassland",
+      "page": 1
+    },
+    {
+      "species": "Bonaparte's Gull",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Brewer's Blackbird",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Broad-winged Hawk",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "Brown Creeper",
+      "biome": "Forest Generalist",
+      "page": 1
+    },
+    {
+      "species": "Brown Thrasher",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Brown-headed Cowbird",
+      "biome": "Habitat Generalist",
+      "page": 1
+    },
+    {
+      "species": "Brown-headed Nuthatch",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Bufflehead",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Canada Goose",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Canada Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Canvasback",
+      "biome": "Wetland",
+      "page": 1
+    },
+    {
+      "species": "Cape May Warbler",
+      "biome": "Boreal Forest",
+      "page": 1
+    },
+    {
+      "species": "Carolina Chickadee",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Carolina Wren",
+      "biome": "Eastern Forest",
+      "page": 1
+    },
+    {
+      "species": "Caspian Tern",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Cattle Egret",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Cedar Waxwing",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Cerulean Warbler",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Chestnut-sided Warbler",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Chimney Swift",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Chipping Sparrow",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Chuck-will's-widow",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Clay-colored Sparrow",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Cliff Swallow",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Common Gallinule",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Common Goldeneye",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Common Grackle",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Common Loon",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Common Merganser",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Common Nighthawk",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Common Raven",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Common Redpoll",
+      "biome": "Arctic Tundra",
+      "page": 2
+    },
+    {
+      "species": "Common Tern",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Common Yellowthroat",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Connecticut Warbler",
+      "biome": "Boreal Forest",
+      "page": 2
+    },
+    {
+      "species": "Cooper's Hawk",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Dark-eyed Junco",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Dickcissel",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Double-crested Cormorant",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Downy Woodpecker",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Dunlin",
+      "biome": "Arctic Tundra",
+      "page": 2
+    },
+    {
+      "species": "Eared Grebe",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Eastern Bluebird",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Eastern Kingbird",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Eastern Meadowlark",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Eastern Phoebe",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Eastern Screech-Owl",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Eastern Towhee",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Eastern Whip-poor-will",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Eastern Wood-Pewee",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "European Starling",
+      "biome": "Introduced",
+      "page": 2
+    },
+    {
+      "species": "Evening Grosbeak",
+      "biome": "Boreal Forest",
+      "page": 2
+    },
+    {
+      "species": "Field Sparrow",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Fish Crow",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Forster's Tern",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Fox Sparrow",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Great Black-backed Gull",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Gadwall",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Glaucous Gull",
+      "biome": "Coasts",
+      "page": 2
+    },
+    {
+      "species": "Glossy Ibis",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Golden-crowned Kinglet",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Golden-winged Warbler",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Grasshopper Sparrow",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Gray Catbird",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Gray Flycatcher",
+      "biome": "Western Forest",
+      "page": 2
+    },
+    {
+      "species": "Gray-cheeked Thrush",
+      "biome": "Boreal Forest",
+      "page": 2
+    },
+    {
+      "species": "Great Blue Heron",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Great Crested Flycatcher",
+      "biome": "Eastern Forest",
+      "page": 2
+    },
+    {
+      "species": "Great Egret",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Great Horned Owl",
+      "biome": "Habitat Generalist",
+      "page": 2
+    },
+    {
+      "species": "Greater Scaup",
+      "biome": "Arctic Tundra",
+      "page": 2
+    },
+    {
+      "species": "Greater White-fronted Goose",
+      "biome": "Arctic Tundra",
+      "page": 2
+    },
+    {
+      "species": "Greater Yellowlegs",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Green Heron",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Green-winged Teal",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Hairy Woodpecker",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Harris's Sparrow",
+      "biome": "Arctic Tundra",
+      "page": 2
+    },
+    {
+      "species": "Henslow's Sparrow",
+      "biome": "Grassland",
+      "page": 2
+    },
+    {
+      "species": "Hermit Thrush",
+      "biome": "Forest Generalist",
+      "page": 2
+    },
+    {
+      "species": "Herring Gull",
+      "biome": "Wetland",
+      "page": 2
+    },
+    {
+      "species": "Hooded Merganser",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Hooded Warbler",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Horned Grebe",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Horned Lark",
+      "biome": "Grassland",
+      "page": 3
+    },
+    {
+      "species": "House Finch",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "House Sparrow",
+      "biome": "Introduced",
+      "page": 3
+    },
+    {
+      "species": "House Wren",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Indigo Bunting",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Kentucky Warbler",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Killdeer",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "King Rail",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Lapland Longspur",
+      "biome": "Arctic Tundra",
+      "page": 3
+    },
+    {
+      "species": "Laughing Gull",
+      "biome": "Coasts",
+      "page": 3
+    },
+    {
+      "species": "Least Bittern",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Least Flycatcher",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Least Sandpiper",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Lesser Scaup",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Lesser Yellowlegs",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Lincoln's Sparrow",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Little Blue Heron",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Loggerhead Shrike",
+      "biome": "Grassland",
+      "page": 3
+    },
+    {
+      "species": "Long-tailed Duck",
+      "biome": "Arctic Tundra",
+      "page": 3
+    },
+    {
+      "species": "Louisiana Waterthrush",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Magnolia Warbler",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Mallard",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Marsh Wren",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Merlin",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Mississippi Kite",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Mourning Dove",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Mute Swan",
+      "biome": "Introduced",
+      "page": 3
+    },
+    {
+      "species": "Northern Rough-winged Swallow",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Northern Saw-whet Owl",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Nashville Warbler",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Northern Flicker",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Northern Bobwhite",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Northern Cardinal",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Northern Harrier",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Northern Mockingbird",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Northern Parula",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Northern Pintail",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Northern Shoveler",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Northern Waterthrush",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Olive-sided Flycatcher",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Orchard Oriole",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Osprey",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Ovenbird",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Painted Bunting",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Palm Warbler",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Pectoral Sandpiper",
+      "biome": "Arctic Tundra",
+      "page": 3
+    },
+    {
+      "species": "Peregrine Falcon",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Philadelphia Vireo",
+      "biome": "Boreal Forest",
+      "page": 3
+    },
+    {
+      "species": "Pied-billed Grebe",
+      "biome": "Wetland",
+      "page": 3
+    },
+    {
+      "species": "Pileated Woodpecker",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Pine Siskin",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Pine Warbler",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Prairie Warbler",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Prothonotary Warbler",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Purple Finch",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Purple Martin",
+      "biome": "Habitat Generalist",
+      "page": 3
+    },
+    {
+      "species": "Red Crossbill",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Red-bellied Woodpecker",
+      "biome": "Eastern Forest",
+      "page": 3
+    },
+    {
+      "species": "Red-breasted Merganser",
+      "biome": "Arctic Tundra",
+      "page": 3
+    },
+    {
+      "species": "Red-breasted Nuthatch",
+      "biome": "Forest Generalist",
+      "page": 3
+    },
+    {
+      "species": "Red-cockaded Woodpecker",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Red-eyed Vireo",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Red-headed Woodpecker",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Red-necked Grebe",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Red-shouldered Hawk",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Red-tailed Hawk",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Red-throated Loon",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Red-winged Blackbird",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Redhead",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Ring-billed Gull",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Ring-necked Duck",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Rock Pigeon",
+      "biome": "Introduced",
+      "page": 4
+    },
+    {
+      "species": "Rose-breasted Grosbeak",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Ross's Goose",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Rough-legged Hawk",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Ruby-crowned Kinglet",
+      "biome": "Boreal Forest",
+      "page": 4
+    },
+    {
+      "species": "Ruby-throated Hummingbird",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Ruddy Duck",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Ruddy Turnstone",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Ruffed Grouse",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Rufous Hummingbird",
+      "biome": "Western Forest",
+      "page": 4
+    },
+    {
+      "species": "Rusty Blackbird",
+      "biome": "Boreal Forest",
+      "page": 4
+    },
+    {
+      "species": "Sanderling",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Savannah Sparrow",
+      "biome": "Grassland",
+      "page": 4
+    },
+    {
+      "species": "Scarlet Tanager",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Sedge Wren",
+      "biome": "Grassland",
+      "page": 4
+    },
+    {
+      "species": "Semipalmated Plover",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Semipalmated Sandpiper",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Sharp-shinned Hawk",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Short-billed Dowitcher",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Short-eared Owl",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Snow Goose",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Snowy Egret",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Solitary Sandpiper",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Song Sparrow",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Sora",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Spotted Sandpiper",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Summer Tanager",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Surf Scoter",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Swainson's Thrush",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Swainson's Warbler",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Swallow-tailed Kite",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Swamp Sparrow",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Tennessee Warbler",
+      "biome": "Boreal Forest",
+      "page": 4
+    },
+    {
+      "species": "Tree Swallow",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Tricolored Heron",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Tufted Titmouse",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "Tundra Swan",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Turkey Vulture",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "Upland Sandpiper",
+      "biome": "Grassland",
+      "page": 4
+    },
+    {
+      "species": "Veery",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Vesper Sparrow",
+      "biome": "Grassland",
+      "page": 4
+    },
+    {
+      "species": "Virginia Rail",
+      "biome": "Wetland",
+      "page": 4
+    },
+    {
+      "species": "Warbling Vireo",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "Western Sandpiper",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "Western Tanager",
+      "biome": "Western Forest",
+      "page": 4
+    },
+    {
+      "species": "Whimbrel",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "White Ibis",
+      "biome": "Wetland",
+      "page": 5
+    },
+    {
+      "species": "White-breasted Nuthatch",
+      "biome": "Forest Generalist",
+      "page": 4
+    },
+    {
+      "species": "White-crowned Sparrow",
+      "biome": "Habitat Generalist",
+      "page": 4
+    },
+    {
+      "species": "White-eyed Vireo",
+      "biome": "Eastern Forest",
+      "page": 4
+    },
+    {
+      "species": "White-rumped Sandpiper",
+      "biome": "Arctic Tundra",
+      "page": 4
+    },
+    {
+      "species": "White-throated Sparrow",
+      "biome": "Boreal Forest",
+      "page": 4
+    },
+    {
+      "species": "White-winged Crossbill",
+      "biome": "Boreal Forest",
+      "page": 4
+    },
+    {
+      "species": "White-winged Dove",
+      "biome": "Aridlands",
+      "page": 4
+    },
+    {
+      "species": "White-winged Scoter",
+      "biome": "Wetland",
+      "page": 5
+    },
+    {
+      "species": "Wild Turkey",
+      "biome": "Forest Generalist",
+      "page": 5
+    },
+    {
+      "species": "Willet",
+      "biome": "Wetland",
+      "page": 5
+    },
+    {
+      "species": "Willow Flycatcher",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Wilson's Plover",
+      "biome": "Coasts",
+      "page": 5
+    },
+    {
+      "species": "Wilson's Snipe",
+      "biome": "Wetland",
+      "page": 5
+    },
+    {
+      "species": "Wilson's Warbler",
+      "biome": "Forest Generalist",
+      "page": 5
+    },
+    {
+      "species": "Winter Wren",
+      "biome": "Boreal Forest",
+      "page": 5
+    },
+    {
+      "species": "Wood Duck",
+      "biome": "Wetland",
+      "page": 5
+    },
+    {
+      "species": "Wood Thrush",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Worm-eating Warbler",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow Warbler",
+      "biome": "Forest Generalist",
+      "page": 5
+    },
+    {
+      "species": "Yellow-bellied Flycatcher",
+      "biome": "Boreal Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow-bellied Sapsucker",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow-billed Cuckoo",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow-breasted Chat",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow-crowned Night-Heron",
+      "biome": "Coasts",
+      "page": 5
+    },
+    {
+      "species": "Yellow-rumped Warbler",
+      "biome": "Forest Generalist",
+      "page": 5
+    },
+    {
+      "species": "Yellow-throated Vireo",
+      "biome": "Eastern Forest",
+      "page": 5
+    },
+    {
+      "species": "Yellow-throated Warbler",
+      "biome": "Eastern Forest",
+      "page": 5
+    }
+  ],
+  "unresolved_labels": ["Accipiter sp", "Blackbird sp", "Buteo sp", "Crow sp", "Dowitcher sp", "Duck sp", "Empidonax sp", "Falcon sp", "Flycatcher sp", "Gull sp", "Hawk sp", "Hummingbird sp", "Ibis sp", "Kinglet sp", "Night-Heron sp", "Owl sp", "Rail sp", "Rufous/Allen's Hummingbird", "Sandpiper sp", "Scaup sp", "Sparrow sp", "Swallow sp", "Tern sp", "Thrush sp", "Umidentified Finch", "Unidentified Accipiter", "Unidentified Blackbird", "Unidentified Buteo", "Unidentified Duck", "Unidentified Falcon", "Unidentified Goose", "Unidentified Gull", "Unidentified Hawk", "Unidentified Kinglet", "Unidentified Loon", "Unidentified Merganser", "Unidentified Nuthatch", "Unidentified Passerine", "Unidentified sandpiper", "Unidentified Scaup", "Unidentified Sparrow", "Unidentified Tern", "Unidentified vulture", "Unidentified Vulture", "Unidentified Woodpecker", "Unidentified Yellowlegs", "Waterthrush sp", "Yellowlegs sp"],
+  "non_species_labels": ["Party Species", "RARER SPECIES"]
+}
