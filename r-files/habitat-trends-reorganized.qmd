@@ -683,33 +683,62 @@ The confidence intervals help distinguish patterns with stronger statistical sup
 
 There are several species of interest that display clear trends among all habitats and seasons. 
 
-## Northern Bobwhite
+## Northern Bobwhite (Forest bird)
+::: {layout-ncol=2}
+![](../species-plots/north_bobwhite_jlw.png)
 
-The northern bobwhite has shown the largest collapse in population counts over the years. Some of the largest decreasing trends are found in spring counts in Durham, which fell from 113 in 1974 to 1 in 2015, and winter counts in Jordan Lake, which fell from 55 in 1978 to 0 in 2021. Looking at the graphs as a whole, the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed the most consistent decreasing trends. However, other plots had spikes in population counts that eventually came down lower than the counts in the initial years, such as Chapel Hill Winter, which started at a count of 25 in 1962, came up to 155 in in 1976 and hovered around that metric for the following years, then came down all the way to 0 in 2024.
+![](../species-plots/north_bobwhite_ds.png)
+:::
 
-## Eastern Meadowlark
+The northern bobwhite has shown the largest collapse in population counts over the years. We looked at this species as it is the species with the clearest decline in counts across all regions and season. Some of the largest decreasing trends are found in spring counts in Durham, which fell from 113 in 1974 to 1 in 2015, and winter counts in Jordan Lake, which fell from 55 in 1978 to 0 in 2021. Looking at the graphs as a whole, the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed the most consistent decreasing trends. However, other plots had spikes in population counts that eventually came down lower than the counts in the initial years, such as Chapel Hill Winter, which started at a count of 25 in 1962, came up to 155 in in 1976 and hovered around that metric for the following years, then came down all the way to 0 in 2024.
 
-The eastern meadowlark also showed consistent downtrends in populations across the seasons and locations. Similar to the Northern Bobwhite, the Meadowlark’s Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed consistent decreases across the years but the other plots showed spikes in the curves of best fit. 
+## Eastern Meadowlark (Grassland bird)
+::: {layout-ncol=2 fig-pos="H"}
+![](../species-plots/east_meadow_jls.png)
 
-## House Sparrow
+![](../species-plots/east_meadow_jlw.png)
+:::
+The eastern meadowlark also showed consistent downtrends in populations across the seasons and locations. The meadowlark seems to have a more consistent shape in the plot curves, hence why we found this species necessary to examine. Similar to the Northern Bobwhite, the meadowlark’s Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots showed consistent decreases across the years but the other plots showed spikes in the curves of best fit. 
 
-Similar to the aforementioned species, the house sparrow showed consistent negative trends in its Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots but spikes in population counts among the Chapel Hill and Durham Winter plots. Chapel Hill Spring, in particular, had a large spike in counts from 1979 to 1988, with population counts around 250-340 around that time. Eventually, the population count came back to around its original count from 1952, which was 34, in the 2020s.
+## House Sparrow (Habitat generalist)
+::: {layout-ncol=2}
+![](../species-plots/h_sparrow_ds.png)
 
-## Bald Eagle 
+![](../species-plots/h_sparrow_jls.png)
+:::
+We looked at this species as it shares similar trends as the previous two species but intriguing spikes in counts. Similar to the aforementioned species, the house sparrow showed consistent negative trends in its Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots but spikes in population counts among the Chapel Hill and Durham Winter plots. Chapel Hill Spring, in particular, had a large spike in counts from 1979 to 1988, with population counts around 250-340 around that time. Eventually, the population count came back to around its original count from 1952, which was 34, in the 2020s.
 
-The bald eagle showed a general uptrend in counts across all plots. For the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots, the curves of best fit show consistently increasing counts. However, the Durham Winter and Chapel Hill Spring plots show a relatively recent (mid-2010s) decline in counts after a consistent increase decades prior. Also, it is important to note that the Chapel Hill plots counted 0 bald eagles up until 1980, which affects how the trendline looks. However, ignoring those years prior to 1980, the Chapel Hill trendlines follow the other locations’ trendlines. 
+## Bald Eagle (Wetland/coastal bird)
+::: {layout-ncol=2 fig-pos="H"}
+![](../species-plots/b_eagle_chs.png)
 
-## Black Vulture
+![](../species-plots/b_eagle_dw.png)
+:::
+We looked at this species due to its consistency in increase of counts across all plots. For the Durham Spring, Jordan Lake Spring, and Jordan Lake Winter plots, the curves of best fit show consistently increasing counts. However, the Durham Winter and Chapel Hill Spring plots show a relatively recent (mid-2010s) decline in counts after a consistent increase decades prior. Also, it is important to note that the Chapel Hill plots counted 0 bald eagles up until 1980, which affects how the trendline looks. However, ignoring those years prior to 1980, the Chapel Hill trendlines follow the other locations’ trendlines. 
 
-The black vulture showed a consistent increase in 5 of the 6 plots, as opposed to the prior species, which only showed consistent increases or decreases in 4 plots or less. The Durham Winter plot is the only plot that doesn’t show the counts continuing to increase, as the population seemingly peaks in the mid 2010s, with a count of 328 in 2016, and then starts to decrease in the following years, mainly after 2020. 
+## Black Vulture (Habitat generalist)
+::: {layout-ncol=2}
+![](../species-plots/vulture_chs.png)
 
-## Chipping Sparrow
+![](../species-plots/vulture_jlw.png)
+:::
+We selected the black vulture as it also showed a consistent increase in 5 of the 6 plots without any decrease in the later years, as opposed to prior species, which only showed consistent increases or decreases in 4 plots or less. The Durham Winter plot is the only plot that doesn’t show the counts continuing to increase, as the population seemingly peaks in the mid 2010s, with a count of 328 in 2016, and then starts to decrease in the following years, mainly after 2020. 
 
-All three winter plots show a steep increase in the trend in the late 1990s to early 2000s. In the years prior, counts were very low and showed a stagnation in counts. The Chapel Hill Winter plot shows the steepest increase in counts, with a count of 63 in 1998 and 603 in 2020. As for the spring plots, the trends are a lot less steep. The Durham Spring curve shows a gradual decrease in counts, but it is hard to truly say as the residuals for each year vary greatly. 
+## Chipping Sparrow (Forest bird)
+::: {layout-ncol=2}
+![](../species-plots/chip_sparrow_chw.png)
 
-## Great Blue Heron
+![](../species-plots/chip_sparrow_jlw.png)
+:::
+All three winter plots show a steep increase in the trend in the late 1990s to early 2000s. In the years prior, counts were very low and showed a stagnation in counts. The Chapel Hill Winter plot shows the steepest increase in counts, with a count of 63 in 1998 and 603 in 2020. As for the spring plots, the trends are a lot less steep. The Durham Spring curve shows a gradual decrease in counts, but it is hard to truly say as the residuals for each year vary greatly. We were interested in this species as there is a large discrepancy in plot curves between spring and winter plots. There seems to be a clear pattern across locations that forms from the season.
 
-All three spring plots show a steep increase in counts across a certain period. For Durham Spring, a steep increase is seen from the early 1990s to early 2000s. For the Jordan Lake and Chapel Hill Spring plots, a sharp incline can be seen from the late 1990s to the early 2010s. As for the winter plots, only the Durham Winter plot shows a steep incline from the late 1970s to early 1990s. It is interesting to note that the Durham and Chapel Hill plots have similar shapes in trends across their respective seasons. For instance, the Chapel Hill plots both have counts that hover at the lower ranges until the 1980s and on, where they peak and then eventually fall down, creating a concave down trend shape.
+## Great Blue Heron (Wetland/coastal bird)
+::: {layout-ncol=2}
+![](../species-plots/blue_her_chs.png)
+
+![](../species-plots/blue_her_jls.png)
+:::
+All three spring plots show a steep increase in counts across a certain period. For Durham Spring, a steep increase is seen from the early 1990s to early 2000s. For the Jordan Lake and Chapel Hill Spring plots, a sharp incline can be seen from the late 1990s to the early 2010s. As for the winter plots, only the Durham Winter plot shows a steep incline from the late 1970s to early 1990s. It is interesting to note that the Durham and Chapel Hill plots have similar shapes in trends across their respective seasons. For instance, the Chapel Hill plots both have counts that hover at the lower ranges until the 1980s and on, where they peak and then eventually fall down, creating a concave down trend shape. We looked at the great blue heron for this specific reason: two locations had similar trends in their respective regions. 
 
 # Limitations and interpretation
 
