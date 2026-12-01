@@ -63,6 +63,9 @@ read_habitat <- function(location, season) {
       habitat = factor(habitat, levels = names(habitat_colors))
     ) |>
     filter(!is.na(year), year >= start_year) |>
+    # Jordan Lake spring 2020 is missing, not an observed zero count.
+    filter(!(.env$location == "jordan_lake" &
+             .env$season == "spring" & year == 2020)) |>
     arrange(habitat, year)
 }
 
